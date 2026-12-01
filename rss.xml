@@ -6,7 +6,27 @@
     <description>Новости, разборы и факты о футболе и ММА с проверенными источниками.</description>
     <language>ru</language>
     <atom:link href="https://dailysport.cc/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 22 Nov 2026 17:06:07 +0300</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:35:18 +0300</lastBuildDate>
+    <item>
+      <title>Александр Волков: рекорд 41-11, гонорары и титульная очередь UFC</title>
+      <link>https://dailysport.cc/mma/aleksandr-volkov/</link>
+      <guid isPermaLink="true">https://dailysport.cc/mma/aleksandr-volkov/</guid>
+      <pubDate>Tue, 01 Dec 2026 19:00:00 +0300</pubDate>
+      <category>mma</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>Волков в UFC: рекорд 41-11, все 20 боев в UFC, спорное поражение Гану, гонорары, рост 201 см и почему титульный бой ещё не подписан.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/alexander-volkov.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Алексей Батраков: статистика в «Галатасарае», зарплата и цена трансфера</title>
+      <link>https://dailysport.cc/football/aleksey-batrakov/</link>
+      <guid isPermaLink="true">https://dailysport.cc/football/aleksey-batrakov/</guid>
+      <pubDate>Tue, 01 Dec 2026 18:30:00 +0300</pubDate>
+      <category>football</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>Батраков в «Галатасарае»: 6 голов в 16 матчах, 4 мяча в ЛЧ, зарплата €3,25 млн, отступные €55 млн, жена и статистика за «Локомотив».</description>
+      <media:content url="https://dailysport.cc/assets/img/og/aleksey-batrakov.jpg" medium="image"/>
+    </item>
     <item>
       <title>Самые дорогие трансферы 2026 года: топ-10 и методология</title>
       <link>https://dailysport.cc/around/samye-dorogie-transfery-2026/</link>
@@ -286,26 +306,6 @@
       <dc:creator>Юрий Лютиков</dc:creator>
       <description>Россия — Намибия 3 октября 2026 в Екатеринбурге — 6:0. Время матча по МСК и Алматы, трансляция на Первом и Okko, билеты и кто такие «Храбрые воины».</description>
       <media:content url="https://dailysport.cc/assets/img/rossiya-namibiya-ekaterinburg.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Сборная России по футболу: рейтинг ФИФА, состав на ноябрь и матчи с Узбекистаном 12-го и Венесуэлой 17-го</title>
-      <link>https://dailysport.cc/football/sbornaya-rossii/</link>
-      <guid isPermaLink="true">https://dailysport.cc/football/sbornaya-rossii/</guid>
-      <pubDate>Mon, 28 Sep 2026 12:00:00 +0300</pubDate>
-      <category>football</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Сборная России: 35-е место в рейтинге ФИФА, состав Карпина на ноябрь, во сколько Узбекистан — Россия 12.11 и Россия — Венесуэла 17.11, где смотреть.</description>
-      <media:content url="https://dailysport.cc/assets/img/sbornaya-rossii-golovin.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>РПЛ 10-й тур: «Зенит» обыграл «Краснодар» 3:2 — итог центрального матча, расписание тура и таблица перед ним</title>
-      <link>https://dailysport.cc/football/rpl-10-tur-raspisanie-vo-skolko-9-11-oktyabrya-krasnodar-zenit/</link>
-      <guid isPermaLink="true">https://dailysport.cc/football/rpl-10-tur-raspisanie-vo-skolko-9-11-oktyabrya-krasnodar-zenit/</guid>
-      <pubDate>Fri, 25 Sep 2026 21:30:00 +0300</pubDate>
-      <category>football</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>РПЛ 10-й тур 9–11 октября: «Зенит» обыграл «Краснодар» 3:2 и догнал лидера по очкам. Время всех 8 матчей по городам СНГ и таблица перед туром.</description>
-      <media:content url="https://dailysport.cc/assets/img/krasnodar-zenit-rpl-10-tur.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
