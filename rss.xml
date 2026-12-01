@@ -6,7 +6,7 @@
     <description>Новости, разборы и факты о футболе и ММА с проверенными источниками.</description>
     <language>ru</language>
     <atom:link href="https://dailysport.cc/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 01 Dec 2026 13:35:18 +0300</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:55:20 +0300</lastBuildDate>
     <item>
       <title>Александр Волков: рекорд 41-11, гонорары и титульная очередь UFC</title>
       <link>https://dailysport.cc/mma/aleksandr-volkov/</link>
@@ -98,13 +98,13 @@
       <media:content url="https://dailysport.cc/assets/img/usman-nurmagomedov-attack-lead.jpg" medium="image"/>
     </item>
     <item>
-      <title>«Спартак» Москва: сколько раз чемпион, состав 2026/27 и почему команда третья, а не первая</title>
+      <title>«Спартак»: таблица, состав и дерби с «Динамо» 6 декабря</title>
       <link>https://dailysport.cc/football/spartak/</link>
       <guid isPermaLink="true">https://dailysport.cc/football/spartak/</guid>
       <pubDate>Tue, 10 Nov 2026 13:00:00 +0300</pubDate>
       <category>football</category>
       <dc:creator>Юрий Лютиков</dc:creator>
-      <description>«Спартак» — 22 чемпионства (12 СССР, 10 России), последнее в 2017-м. Таблица РПЛ, все матчи 2026/27, состав, тренер Карседо, рекордсмены и ближайшие игры.</description>
+      <description>«Спартак» третий в РПЛ с 31 очком после 16 туров. Итоги ноября, состав, статистика против топов и дерби с «Динамо» 6 декабря.</description>
       <media:content url="https://dailysport.cc/assets/img/spartak-lukoil-arena.jpg" medium="image"/>
     </item>
     <item>
@@ -138,13 +138,13 @@
       <media:content url="https://dailysport.cc/assets/img/og/aleksandr-golovin.jpg" medium="image"/>
     </item>
     <item>
-      <title>Умар Нурмагомедов: рекорд 20-2, все бои и схватка с Фейбером 14 ноября</title>
+      <title>Умар Нурмагомедов: рекорд 20-2, инцидент в Абу-Даби и когда возвращение</title>
       <link>https://dailysport.cc/mma/umar-nurmagomedov/</link>
       <guid isPermaLink="true">https://dailysport.cc/mma/umar-nurmagomedov/</guid>
       <pubDate>Tue, 03 Nov 2026 12:00:00 +0300</pubDate>
       <category>mma</category>
       <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Рекорд Умара Нурмагомедова 20-2: все 22 боя, кому проиграл, рост и вес, место в рейтинге UFC и схватка с Юрайей Фейбером на RAF 14 ноября в Абу-Даби.</description>
+      <description>Почему Умар Нурмагомедов не вышел против Фейбера на RAF, чем закончилась драка в отеле Абу-Даби, рекорд 20-2 и сроки возвращения в UFC.</description>
       <media:content url="https://dailysport.cc/assets/img/og/umar-nurmagomedov.jpg" medium="image"/>
     </item>
     <item>
@@ -168,13 +168,13 @@
       <media:content url="https://dailysport.cc/assets/img/og/arsen-zakharyan-2021.jpg" medium="image"/>
     </item>
     <item>
-      <title>RAF 14: пояс Царукяна за 78 секунд, Лоулер без единого балла и первое поражение Берроуза — что это значит для Абу-Даби 14 ноября</title>
+      <title>RAF 14 и Абу-Даби: пояс Царукяна, титул Чимаева и все результаты</title>
       <link>https://dailysport.cc/mma/raf-14/</link>
       <guid isPermaLink="true">https://dailysport.cc/mma/raf-14/</guid>
       <pubDate>Sun, 25 Oct 2026 16:00:00 +0300</pubDate>
       <category>mma</category>
       <dc:creator>Юрий Лютиков</dc:creator>
-      <description>RAF 14: Царукян взял пояс за 78 секунд и наступил на Дэниса, Чимаев оставил Лоулера без балла, Берроуз проиграл 23-летнему. Все 12 схваток и что ждёт 14 ноября.</description>
+      <description>RAF 14: Царукян взял пояс за 78 секунд, Чимаев оставил Лоулера без балла. Затем в Абу-Даби Царукян и Чимаев победили 10:0, а Лазишвили сенсационно обыграл Фейбера.</description>
       <media:content url="https://dailysport.cc/assets/img/og/robbie-lawler-raf-14.jpg" medium="image"/>
     </item>
     <item>
@@ -196,6 +196,16 @@
       <dc:creator>Юрий Лютиков</dc:creator>
       <description>UFC показала шорты Петра Яна с флагом России к трилогии на UFC 333. Как борьба Двалишвили приведёт его лицо к триколору и почему это уже мем.</description>
       <media:content url="https://dailysport.cc/assets/img/og/petr-yan-shorty-flag-ufc-333.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>UFC 333: два пояса за одну ночь и десять бойцов из СНГ — весь кард, время по городам, трансляции и цена билета</title>
+      <link>https://dailysport.cc/mma/ufc-333-vo-skolko-msk-kard-gde-smotret-evloev-yan/</link>
+      <guid isPermaLink="true">https://dailysport.cc/mma/ufc-333-vo-skolko-msk-kard-gde-smotret-evloev-yan/</guid>
+      <pubDate>Tue, 20 Oct 2026 19:00:00 +0300</pubDate>
+      <category>mma</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>UFC 333 24 октября: прелимы в 17:00 и 19:00, основной кард в 21:00 МСК. Все 14 боёв, время по городам СНГ, трансляции по странам и цены билетов.</description>
+      <media:content url="https://dailysport.cc/assets/img/petr-yan-ufc-333.jpg" medium="image"/>
     </item>
     <item>
       <title>Все бои Мовсара Евлоева в UFC: 10 решений из 10, 160 минут в клетке и первое поражение — от Волкановски</title>
@@ -238,13 +248,13 @@
       <media:content url="https://dailysport.cc/assets/img/colby-covington-raf.jpg" medium="image"/>
     </item>
     <item>
-      <title>Хамзат Чимаев: рекорд 15-1, рост, вес и следующий бой — Уайдман 14 ноября вместо Ковингтона</title>
+      <title>Хамзат Чимаев: рекорд 15-1 и следующая схватка с Рашадом Эвансом</title>
       <link>https://dailysport.cc/mma/khamzat-chimaev/</link>
       <guid isPermaLink="true">https://dailysport.cc/mma/khamzat-chimaev/</guid>
       <pubDate>Mon, 12 Oct 2026 20:00:00 +0300</pubDate>
       <category>mma</category>
       <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Хамзат Чимаев: рекорд 15-1, рост, вес, кому проиграл и когда следующий бой. 14 ноября в Абу-Даби борется с Уайдманом: Ковингтон снялся. Все бои в UFC.</description>
+      <description>Чимаев победил Уайдмана 10:0 и взял пояс RAF. Следующая защита — Рашад Эванс 19 декабря на RAF 16. Рекорд 15-1, все бои UFC и почему в UFC даты нет.</description>
       <media:content url="https://dailysport.cc/assets/img/og/khamzat-chimaev.jpg" medium="image"/>
     </item>
     <item>
@@ -278,13 +288,13 @@
       <media:content url="https://dailysport.cc/assets/img/og/ronaldo-sbornaya-portugalii.jpg" medium="image"/>
     </item>
     <item>
-      <title>«Зенит»: сколько раз чемпион, состав 2026/27, таблица после 3:2 в Краснодаре и матч с «Ахматом» 18 октября</title>
+      <title>«Зенит»: таблица, состав и матч с «Балтикой» 5 декабря</title>
       <link>https://dailysport.cc/football/zenit/</link>
       <guid isPermaLink="true">https://dailysport.cc/football/zenit/</guid>
       <pubDate>Sun, 04 Oct 2026 19:00:00 +0300</pubDate>
       <category>football</category>
       <dc:creator>Юрий Лютиков</dc:creator>
-      <description>«Зенит» — 11-кратный чемпион России: все трофеи, состав 2026/27, место в таблице РПЛ, результаты сезона, 3:2 в Краснодаре и следующий матч — «Ахмат» 18 октября.</description>
+      <description>«Зенит» лидирует в РПЛ с 34 очками после победы над ЦСКА 4:1. Результаты сезона, состав, трофеи и матч с «Балтикой» 5 декабря.</description>
       <media:content url="https://dailysport.cc/assets/img/zenit-gazprom-arena.jpg" medium="image"/>
     </item>
     <item>
@@ -296,16 +306,6 @@
       <dc:creator>Юрий Лютиков</dc:creator>
       <description>Когда Россию допустят до международных соревнований по футболу: решение МОК 7 июля 2026, позиция ФИФА и Инфантино, отказ Чеферина, Евро-2028 и ЧМ-2030.</description>
       <media:content url="https://dailysport.cc/assets/img/uefa-nyon-dopusk-rossii.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Россия — Намибия 3 октября: итог 6:0 в Екатеринбурге, время матча, трансляция и кто такие «Храбрые воины»</title>
-      <link>https://dailysport.cc/football/rossiya-namibiya-3-oktyabrya-vo-skolko-gde-smotret-bilety/</link>
-      <guid isPermaLink="true">https://dailysport.cc/football/rossiya-namibiya-3-oktyabrya-vo-skolko-gde-smotret-bilety/</guid>
-      <pubDate>Mon, 28 Sep 2026 12:30:00 +0300</pubDate>
-      <category>football</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Россия — Намибия 3 октября 2026 в Екатеринбурге — 6:0. Время матча по МСК и Алматы, трансляция на Первом и Okko, билеты и кто такие «Храбрые воины».</description>
-      <media:content url="https://dailysport.cc/assets/img/rossiya-namibiya-ekaterinburg.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
