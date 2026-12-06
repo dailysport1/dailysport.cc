@@ -6,7 +6,17 @@
     <description>Новости, разборы и факты о футболе и ММА с проверенными источниками.</description>
     <language>ru</language>
     <atom:link href="https://dailysport.cc/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 01 Dec 2026 18:55:20 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:51:42 +0300</lastBuildDate>
+    <item>
+      <title>Роман Копылов: рекорд 17-5, нокауты и победа над Адесаньей</title>
+      <link>https://dailysport.cc/mma/roman-kopylov/</link>
+      <guid isPermaLink="true">https://dailysport.cc/mma/roman-kopylov/</guid>
+      <pubDate>Sun, 06 Dec 2026 18:00:00 +0300</pubDate>
+      <category>mma</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>Копылов победил Адесанью после двух дней подготовки. Все 14 боёв в UFC, шесть сорванных поединков, 13 нокаутов и что даст эта победа.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/mma-octagon-2.jpg" medium="image"/>
+    </item>
     <item>
       <title>Александр Волков: рекорд 41-11, гонорары и титульная очередь UFC</title>
       <link>https://dailysport.cc/mma/aleksandr-volkov/</link>
@@ -296,16 +306,6 @@
       <dc:creator>Юрий Лютиков</dc:creator>
       <description>«Зенит» лидирует в РПЛ с 34 очками после победы над ЦСКА 4:1. Результаты сезона, состав, трофеи и матч с «Балтикой» 5 декабря.</description>
       <media:content url="https://dailysport.cc/assets/img/zenit-gazprom-arena.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Когда Россию допустят к футболу: что решили ФИФА и УЕФА после снятия ограничений МОК и что с Евро-2028</title>
-      <link>https://dailysport.cc/football/kogda-rossiyu-dopustyat-k-futbolu-fifa-uefa/</link>
-      <guid isPermaLink="true">https://dailysport.cc/football/kogda-rossiyu-dopustyat-k-futbolu-fifa-uefa/</guid>
-      <pubDate>Mon, 28 Sep 2026 13:00:00 +0300</pubDate>
-      <category>football</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Когда Россию допустят до международных соревнований по футболу: решение МОК 7 июля 2026, позиция ФИФА и Инфантино, отказ Чеферина, Евро-2028 и ЧМ-2030.</description>
-      <media:content url="https://dailysport.cc/assets/img/uefa-nyon-dopusk-rossii.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
