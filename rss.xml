@@ -6,7 +6,47 @@
     <description>Новости, разборы и факты о футболе и ММА с проверенными источниками.</description>
     <language>ru</language>
     <atom:link href="https://dailysport.cc/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 06 Dec 2026 14:51:42 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 07:32:30 +0300</lastBuildDate>
+    <item>
+      <title>Пратес — Моралес: дата боя на UFC 336 и сравнение бойцов</title>
+      <link>https://dailysport.cc/mma/prates-morales-ufc-336/</link>
+      <guid isPermaLink="true">https://dailysport.cc/mma/prates-morales-ufc-336/</guid>
+      <pubDate>Sun, 13 Dec 2026 13:00:00 +0300</pubDate>
+      <category>mma</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>Пратес и Моралес дерутся 30 января в Торонто за временный титул UFC. Сравнение ударной статистики, нокдаунов, возраста, простоя и уровня соперников.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/prates-morales-ufc-336.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Арман Царукян: когда следующий бой за титул UFC</title>
+      <link>https://dailysport.cc/mma/tsarukyan-titulnyy-boy/</link>
+      <guid isPermaLink="true">https://dailysport.cc/mma/tsarukyan-titulnyy-boy/</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 +0300</pubDate>
+      <category>mma</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>Царукян сказал, что UFC пообещала ему титульный бой. Разбираем три сценария с Гэтжи, Пимблеттом и Волкановски, операцию на спине и дату в Анахайме.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/tsarukyan-titulnyy-boy.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Арсен Захарян: почему он не играет в «Реал Сосьедаде»</title>
+      <link>https://dailysport.cc/football/zakharyan-pochemu-ne-igraet/</link>
+      <guid isPermaLink="true">https://dailysport.cc/football/zakharyan-pochemu-ne-igraet/</guid>
+      <pubDate>Sun, 13 Dec 2026 11:00:00 +0300</pubDate>
+      <category>football</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>Почему Захарян не играет в «Реал Сосьедаде»: меньше 300 минут, замена в перерыве против «Торренсе», цифры потерь, позиция Матараццо и ответ агента.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/zakharyan-real-sociedad-2026.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Батраков: что скрывают 13 очков в «Галатасарае»</title>
+      <link>https://dailysport.cc/football/batrakov-13-ochkov/</link>
+      <guid isPermaLink="true">https://dailysport.cc/football/batrakov-13-ochkov/</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:00 +0300</pubDate>
+      <category>football</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>У Батракова 13 очков в 19 матчах за «Галатасарай». Разбираем домашние и выездные цифры, Лигу чемпионов, цену трансфера и предел этой статистики.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/batrakov-13-ochkov.jpg" medium="image"/>
+    </item>
     <item>
       <title>Роман Копылов: рекорд 17-5, нокауты и победа над Адесаньей</title>
       <link>https://dailysport.cc/mma/roman-kopylov/</link>
@@ -15,7 +55,7 @@
       <category>mma</category>
       <dc:creator>Юрий Лютиков</dc:creator>
       <description>Копылов победил Адесанью после двух дней подготовки. Все 14 боёв в UFC, шесть сорванных поединков, 13 нокаутов и что даст эта победа.</description>
-      <media:content url="https://dailysport.cc/assets/img/og/mma-octagon-2.jpg" medium="image"/>
+      <media:content url="https://dailysport.cc/assets/img/og/roman-kopylov.jpg" medium="image"/>
     </item>
     <item>
       <title>Александр Волков: рекорд 41-11, гонорары и титульная очередь UFC</title>
@@ -34,7 +74,7 @@
       <pubDate>Tue, 01 Dec 2026 18:30:00 +0300</pubDate>
       <category>football</category>
       <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Батраков в «Галатасарае»: 6 голов в 16 матчах, 4 мяча в ЛЧ, зарплата €3,25 млн, отступные €55 млн, жена и статистика за «Локомотив».</description>
+      <description>Батраков в «Галатасарае»: 7 голов и 6 передач в 19 матчах, 4 мяча в ЛЧ, зарплата €3,25 млн, отступные €55 млн и статистика.</description>
       <media:content url="https://dailysport.cc/assets/img/og/aleksey-batrakov.jpg" medium="image"/>
     </item>
     <item>
@@ -174,7 +214,7 @@
       <pubDate>Thu, 29 Oct 2026 12:00:00 +0300</pubDate>
       <category>football</category>
       <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Арсен Захарян — «Реал Сосьедад»: статистика по сезонам, зарплата и стоимость, хронология травм на 49 матчей, гол «Депортиво» после 348 дней и сборная.</description>
+      <description>Арсен Захарян — «Реал Сосьедад»: 290 минут и 2 гола в сезоне, замена в перерыве против «Торренсе», зарплата, травмы и аренда.</description>
       <media:content url="https://dailysport.cc/assets/img/og/arsen-zakharyan-2021.jpg" medium="image"/>
     </item>
     <item>
@@ -266,46 +306,6 @@
       <dc:creator>Юрий Лютиков</dc:creator>
       <description>Чимаев победил Уайдмана 10:0 и взял пояс RAF. Следующая защита — Рашад Эванс 19 декабря на RAF 16. Рекорд 15-1, все бои UFC и почему в UFC даты нет.</description>
       <media:content url="https://dailysport.cc/assets/img/og/khamzat-chimaev.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Все бои Хамзата Чимаева в UFC и RAF: финиши по секундам, 98 минут в клетке и что говорят цифры</title>
-      <link>https://dailysport.cc/mma/khamzat-chimaev-vse-boi-statistika/</link>
-      <guid isPermaLink="true">https://dailysport.cc/mma/khamzat-chimaev-vse-boi-statistika/</guid>
-      <pubDate>Mon, 05 Oct 2026 21:00:00 +0300</pubDate>
-      <category>mma</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Все 10 боёв Чимаева в UFC и 3 матча RAF: сколько длился каждый, самые быстрые финиши, 98 минут в клетке и почему против чемпионов он идёт на решение.</description>
-      <media:content url="https://dailysport.cc/assets/img/og/chimaev-fightstat-ufc319.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Билетный конфликт «Зенита» и «Краснодара»: как спор за 3000 мест закончился 1140 билетами и победой 3:2</title>
-      <link>https://dailysport.cc/around/zenit-krasnodar-konflikt-iz-za-biletov/</link>
-      <guid isPermaLink="true">https://dailysport.cc/around/zenit-krasnodar-konflikt-iz-za-biletov/</guid>
-      <pubDate>Mon, 05 Oct 2026 18:30:00 +0300</pubDate>
-      <category>around</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>1140 билетов вместо 2850, утечка закрытой ссылки к фанатам «Краснодара», бык на газоне и победа «Зенита» 3:2. Как закончился спор и что ответили РПЛ и РФС.</description>
-      <media:content url="https://dailysport.cc/assets/img/krasnodar-stadion-bilety.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Почему Роналду ушёл из сборной Португалии: конфликт с Жезушем, 30 дней дисквалификации и вернётся ли он в ноябре</title>
-      <link>https://dailysport.cc/around/pochemu-ronaldu-ushel-iz-sbornoy-portugalii/</link>
-      <guid isPermaLink="true">https://dailysport.cc/around/pochemu-ronaldu-ushel-iz-sbornoy-portugalii/</guid>
-      <pubDate>Mon, 05 Oct 2026 18:00:00 +0300</pubDate>
-      <category>around</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>FPF дисквалифицировала Роналду на 30 дней и оштрафовала на 255 €. Как считали наказание, версия Роналду о ссоре с Жезушем и сыграет ли он в ноябре.</description>
-      <media:content url="https://dailysport.cc/assets/img/og/ronaldo-sbornaya-portugalii.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>«Зенит»: таблица, состав и матч с «Балтикой» 5 декабря</title>
-      <link>https://dailysport.cc/football/zenit/</link>
-      <guid isPermaLink="true">https://dailysport.cc/football/zenit/</guid>
-      <pubDate>Sun, 04 Oct 2026 19:00:00 +0300</pubDate>
-      <category>football</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>«Зенит» лидирует в РПЛ с 34 очками после победы над ЦСКА 4:1. Результаты сезона, состав, трофеи и матч с «Балтикой» 5 декабря.</description>
-      <media:content url="https://dailysport.cc/assets/img/zenit-gazprom-arena.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
