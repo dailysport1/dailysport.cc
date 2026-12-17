@@ -6,7 +6,47 @@
     <description>Новости, разборы и факты о футболе и ММА с проверенными источниками.</description>
     <language>ru</language>
     <atom:link href="https://dailysport.cc/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 13 Dec 2026 07:32:30 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:36:53 +0300</lastBuildDate>
+    <item>
+      <title>Диего Лопес: кто следующий после нокаута Оливейры</title>
+      <link>https://dailysport.cc/mma/lopes-sleduyushiy-boy/</link>
+      <guid isPermaLink="true">https://dailysport.cc/mma/lopes-sleduyushiy-boy/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 +0300</pubDate>
+      <category>mma</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>Диего Лопес выиграл пояс BMF за 58 секунд и хочет Холлоуэя или Гэтжи. Сравниваем два сценария, рейтинги и шансы на титул.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/lopes-sleduyushiy-boy.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Павлович — Перейра: почему 28–25 по ударам обманчивы</title>
+      <link>https://dailysport.cc/mma/pavlovich-pereira-ufc335/</link>
+      <guid isPermaLink="true">https://dailysport.cc/mma/pavlovich-pereira-ufc335/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 +0300</pubDate>
+      <category>mma</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>Перейра нокаутировал Павловича на UFC 335 во втором раунде. Статистика, эпизод, где Павлович не добил, и реакция бойцов.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/pavlovich-pereira-ufc335.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Головин в «Спартак» или «Зенит»: что правда о трансфере</title>
+      <link>https://dailysport.cc/football/golovin-spartak-zenit/</link>
+      <guid isPermaLink="true">https://dailysport.cc/football/golovin-spartak-zenit/</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 +0300</pubDate>
+      <category>football</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>Головин вернулся в группу «Монако» после травмы, но «Спартак» ведёт переговоры, а «Зенит» следит. Разбираем деньги, шансы и роль ЦСКА.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/golovin-spartak-zenit.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Сафонов: 10 трофеев в ПСЖ и цена этой коллекции</title>
+      <link>https://dailysport.cc/football/safonov-10-trofeev/</link>
+      <guid isPermaLink="true">https://dailysport.cc/football/safonov-10-trofeev/</guid>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 +0300</pubDate>
+      <category>football</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>Матвей Сафонов выиграл десятый трофей с ПСЖ: разбор финала в Дохе, статистика сезона, спор о цене коллекции и проверка 21 декабря.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/safonov-10-trofeev.jpg" medium="image"/>
+    </item>
     <item>
       <title>Пратес — Моралес: дата боя на UFC 336 и сравнение бойцов</title>
       <link>https://dailysport.cc/mma/prates-morales-ufc-336/</link>
@@ -266,46 +306,6 @@
       <dc:creator>Юрий Лютиков</dc:creator>
       <description>Все бои Евлоева в UFC: 10 побед решением за 160 минут и первое поражение — ТКО от Волкановски на UFC 333. Удары, тейкдауны и контроль по каждому бою.</description>
       <media:content url="https://dailysport.cc/assets/img/og/movsar-evloev-m1.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Почему сборная России четвёртый год стоит на 35-м месте рейтинга ФИФА: считаем по формуле, сколько стоит каждая победа</title>
-      <link>https://dailysport.cc/football/pochemu-sbornaya-rossii-35-mesto-reyting-fifa/</link>
-      <guid isPermaLink="true">https://dailysport.cc/football/pochemu-sbornaya-rossii-35-mesto-reyting-fifa/</guid>
-      <pubDate>Sat, 17 Oct 2026 19:00:00 +0300</pubDate>
-      <category>football</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Место сборной России в рейтинге ФИФА — 35-е, 1537,45 балла. Почему оно не падает без турниров и сколько очков даёт каждая победа: считаем по формуле ФИФА.</description>
-      <media:content url="https://dailysport.cc/assets/img/infantino-fifa-rossiya.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Сколько стоит сборная России: €252,8 млн, цена каждого игрока Карпина и почему Иран в 10 раз дешевле, но выше в рейтинге ФИФА</title>
-      <link>https://dailysport.cc/football/skolko-stoit-sbornaya-rossii-cena-igrokov-karpina/</link>
-      <guid isPermaLink="true">https://dailysport.cc/football/skolko-stoit-sbornaya-rossii-cena-igrokov-karpina/</guid>
-      <pubDate>Mon, 12 Oct 2026 21:30:00 +0300</pubDate>
-      <category>football</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Сборная России стоит €252,8 млн по Transfermarkt. Цена всех 27 игроков, кто дороже всех, сколько дают ЦСКА и «Зенит» и почему Иран в 10 раз дешевле, но выше.</description>
-      <media:content url="https://dailysport.cc/assets/img/og/karpin-sbornaya-cena.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Бойцы UFC против борцов в RAF: все 41 схватка, счёт 12:11 — и 6:11, если убрать Царукяна и Чимаева</title>
-      <link>https://dailysport.cc/mma/boytsy-ufc-v-borbe-raf-vse-shvatki-schet/</link>
-      <guid isPermaLink="true">https://dailysport.cc/mma/boytsy-ufc-v-borbe-raf-vse-shvatki-schet/</guid>
-      <pubDate>Mon, 12 Oct 2026 21:00:00 +0300</pubDate>
-      <category>mma</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Мы свели все схватки бойцов UFC в лиге RAF: 41 матч, 12:11 против борцов и 6:11 без Царукяна и Чимаева. Правила RAF, кто владеет лигой, сколько платят.</description>
-      <media:content url="https://dailysport.cc/assets/img/colby-covington-raf.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Хамзат Чимаев: рекорд 15-1 и следующая схватка с Рашадом Эвансом</title>
-      <link>https://dailysport.cc/mma/khamzat-chimaev/</link>
-      <guid isPermaLink="true">https://dailysport.cc/mma/khamzat-chimaev/</guid>
-      <pubDate>Mon, 12 Oct 2026 20:00:00 +0300</pubDate>
-      <category>mma</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Чимаев победил Уайдмана 10:0 и взял пояс RAF. Следующая защита — Рашад Эванс 19 декабря на RAF 16. Рекорд 15-1, все бои UFC и почему в UFC даты нет.</description>
-      <media:content url="https://dailysport.cc/assets/img/og/khamzat-chimaev.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
