@@ -6,7 +6,57 @@
     <description>Новости, разборы и факты о футболе и ММА с проверенными источниками.</description>
     <language>ru</language>
     <atom:link href="https://dailysport.cc/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 17 Dec 2026 19:36:53 +0300</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:34:34 +0300</lastBuildDate>
+    <item>
+      <title>Почему «Кайрат» вылетел из Лиги конференций</title>
+      <link>https://dailysport.cc/around/kairat-conference-vylet/</link>
+      <guid isPermaLink="true">https://dailysport.cc/around/kairat-conference-vylet/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:40:00 +0300</pubDate>
+      <category>around</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>«Кайрат» финишировал 28-м в Лиге конференций. Считаем домашние и выездные матчи, паузу чемпионата, перелёты, бюджет и €4,65 млн от УЕФА.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/kairat-conference-vylet.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Чимаев — Эванс: цифры перед RAF 16</title>
+      <link>https://dailysport.cc/mma/chimaev-evans-raf16/</link>
+      <guid isPermaLink="true">https://dailysport.cc/mma/chimaev-evans-raf16/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:10:00 +0300</pubDate>
+      <category>mma</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>Чимаев защищает титул RAF против 47-летнего Эванса. Считаем пять побед, разбираем борцовское прошлое соперника и смысл подписания Махачева.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/chimaev-evans-raf16.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Эндрик в «Милан» за €80 млн: что не так с выкупом</title>
+      <link>https://dailysport.cc/football/endrick-milan-transfer/</link>
+      <guid isPermaLink="true">https://dailysport.cc/football/endrick-milan-transfer/</guid>
+      <pubDate>Sat, 19 Dec 2026 11:30:00 +0300</pubDate>
+      <category>football</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>Эндрик публично попросил уход из «Реала», а «Милан» готовит €60–80 млн с выкупом около €100 млн. Считаем инвестиции, зарплату и сценарий Нико Паса.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/endrik-milan-prodazha.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Сирил Ган: рекорд 15-2, титул UFC и следующий бой</title>
+      <link>https://dailysport.cc/mma/ciryl-gane/</link>
+      <guid isPermaLink="true">https://dailysport.cc/mma/ciryl-gane/</guid>
+      <pubDate>Thu, 17 Dec 2026 18:45:00 +0300</pubDate>
+      <category>mma</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>Все бои Сирила Гана в UFC, защита титула над Хокитом на UFC 334, оценки гонораров, роли в кино и кого UFC поставит следующим.</description>
+      <media:content url="https://dailysport.cc/assets/img/ciryl-gane.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Александр Волков: рекорд 41-11, гонорары и титульная очередь UFC</title>
+      <link>https://dailysport.cc/mma/aleksandr-volkov/</link>
+      <guid isPermaLink="true">https://dailysport.cc/mma/aleksandr-volkov/</guid>
+      <pubDate>Thu, 17 Dec 2026 18:30:00 +0300</pubDate>
+      <category>mma</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>Волков в UFC: рекорд 41-11, все 20 боев в UFC, спорное поражение Гану, гонорары, рост 201 см и почему титульный бой ещё не подписан.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/alexander-volkov.jpg" medium="image"/>
+    </item>
     <item>
       <title>Диего Лопес: кто следующий после нокаута Оливейры</title>
       <link>https://dailysport.cc/mma/lopes-sleduyushiy-boy/</link>
@@ -44,7 +94,7 @@
       <pubDate>Thu, 17 Dec 2026 14:00:00 +0300</pubDate>
       <category>football</category>
       <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Матвей Сафонов выиграл десятый трофей с ПСЖ: разбор финала в Дохе, статистика сезона, спор о цене коллекции и проверка 21 декабря.</description>
+      <description>Матвей Сафонов выиграл десятый трофей с ПСЖ: разбор финала в Дохе, статистика сезона, спор о цене коллекции и проверка 3 января.</description>
       <media:content url="https://dailysport.cc/assets/img/og/safonov-10-trofeev.jpg" medium="image"/>
     </item>
     <item>
@@ -98,16 +148,6 @@
       <media:content url="https://dailysport.cc/assets/img/og/roman-kopylov.jpg" medium="image"/>
     </item>
     <item>
-      <title>Александр Волков: рекорд 41-11, гонорары и титульная очередь UFC</title>
-      <link>https://dailysport.cc/mma/aleksandr-volkov/</link>
-      <guid isPermaLink="true">https://dailysport.cc/mma/aleksandr-volkov/</guid>
-      <pubDate>Tue, 01 Dec 2026 19:00:00 +0300</pubDate>
-      <category>mma</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Волков в UFC: рекорд 41-11, все 20 боев в UFC, спорное поражение Гану, гонорары, рост 201 см и почему титульный бой ещё не подписан.</description>
-      <media:content url="https://dailysport.cc/assets/img/og/alexander-volkov.jpg" medium="image"/>
-    </item>
-    <item>
       <title>Алексей Батраков: статистика в «Галатасарае», зарплата и цена трансфера</title>
       <link>https://dailysport.cc/football/aleksey-batrakov/</link>
       <guid isPermaLink="true">https://dailysport.cc/football/aleksey-batrakov/</guid>
@@ -136,16 +176,6 @@
       <dc:creator>Юрий Лютиков</dc:creator>
       <description>Первый номер ПСЖ: цифры сезона 2026/27, четыре пенальти со сломанной рукой, оценки зарплаты и что решил Конституционный суд по алиментам.</description>
       <media:content url="https://dailysport.cc/assets/img/matvei-safonov.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Сирил Ган: рекорд 15-2, титул UFC и следующий бой</title>
-      <link>https://dailysport.cc/mma/ciryl-gane/</link>
-      <guid isPermaLink="true">https://dailysport.cc/mma/ciryl-gane/</guid>
-      <pubDate>Sun, 22 Nov 2026 18:00:00 +0300</pubDate>
-      <category>mma</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Все бои Сирила Гана в UFC, защита титула над Хокитом на UFC 334, оценки гонораров, роли в кино и кого UFC поставит следующим.</description>
-      <media:content url="https://dailysport.cc/assets/img/ciryl-gane.jpg" medium="image"/>
     </item>
     <item>
       <title>Мераб Двалишвили: рекорд 21-6, все бои в UFC и что дальше после Абу-Даби</title>
@@ -276,36 +306,6 @@
       <dc:creator>Юрий Лютиков</dc:creator>
       <description>UFC 333: все результаты, статистика боя Ян — Двалишвили по раундам, первое поражение Евлоева и выбор Уайта между О</description>
       <media:content url="https://dailysport.cc/assets/img/og/volkanovski-ufc-333-itogi.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Мераб Двалишвили поцелует флаг России? Петр Ян выйдет на UFC 333 в шортах с триколором</title>
-      <link>https://dailysport.cc/mma/yan-shorty-flag-rossii-ufc-333/</link>
-      <guid isPermaLink="true">https://dailysport.cc/mma/yan-shorty-flag-rossii-ufc-333/</guid>
-      <pubDate>Fri, 23 Oct 2026 19:30:00 +0300</pubDate>
-      <category>mma</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>UFC показала шорты Петра Яна с флагом России к трилогии на UFC 333. Как борьба Двалишвили приведёт его лицо к триколору и почему это уже мем.</description>
-      <media:content url="https://dailysport.cc/assets/img/og/petr-yan-shorty-flag-ufc-333.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>UFC 333: два пояса за одну ночь и десять бойцов из СНГ — весь кард, время по городам, трансляции и цена билета</title>
-      <link>https://dailysport.cc/mma/ufc-333-vo-skolko-msk-kard-gde-smotret-evloev-yan/</link>
-      <guid isPermaLink="true">https://dailysport.cc/mma/ufc-333-vo-skolko-msk-kard-gde-smotret-evloev-yan/</guid>
-      <pubDate>Tue, 20 Oct 2026 19:00:00 +0300</pubDate>
-      <category>mma</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>UFC 333 24 октября: прелимы в 17:00 и 19:00, основной кард в 21:00 МСК. Все 14 боёв, время по городам СНГ, трансляции по странам и цены билетов.</description>
-      <media:content url="https://dailysport.cc/assets/img/petr-yan-ufc-333.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Все бои Мовсара Евлоева в UFC: 10 решений из 10, 160 минут в клетке и первое поражение — от Волкановски</title>
-      <link>https://dailysport.cc/mma/movsar-evloev-vse-boi-ufc-statistika/</link>
-      <guid isPermaLink="true">https://dailysport.cc/mma/movsar-evloev-vse-boi-ufc-statistika/</guid>
-      <pubDate>Mon, 19 Oct 2026 18:00:00 +0300</pubDate>
-      <category>mma</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Все бои Евлоева в UFC: 10 побед решением за 160 минут и первое поражение — ТКО от Волкановски на UFC 333. Удары, тейкдауны и контроль по каждому бою.</description>
-      <media:content url="https://dailysport.cc/assets/img/og/movsar-evloev-m1.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
