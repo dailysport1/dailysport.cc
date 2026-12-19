@@ -7,8 +7,13 @@
   </url>
   <url>
     <loc>https://dailysport.cc/around/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dailysport.cc/around/kairat-conference-vylet/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dailysport.cc/around/merab-usman-arest-reaktsiya/</loc>
@@ -86,6 +91,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://dailysport.cc/football/endrick-milan-transfer/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://dailysport.cc/football/enzo-fernandez-man-city-125-deadline-day/</loc>
     <lastmod>2026-09-02</lastmod>
     <priority>0.7</priority>
@@ -107,7 +117,7 @@
   </url>
   <url>
     <loc>https://dailysport.cc/football/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -232,12 +242,12 @@
   </url>
   <url>
     <loc>https://dailysport.cc/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://dailysport.cc/mma/aleksandr-volkov/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -261,6 +271,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://dailysport.cc/mma/chimaev-evans-raf16/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://dailysport.cc/mma/chimaev-vudli-rezultat-raf-moscow-kto-sleduyushiy/</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.7</priority>
@@ -272,7 +287,7 @@
   </url>
   <url>
     <loc>https://dailysport.cc/mma/ciryl-gane/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -282,7 +297,7 @@
   </url>
   <url>
     <loc>https://dailysport.cc/mma/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -477,17 +492,17 @@
   </url>
   <url>
     <loc>https://dailysport.cc/schedule/football/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dailysport.cc/schedule/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dailysport.cc/schedule/mma/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
