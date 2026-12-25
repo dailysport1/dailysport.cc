@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="512x512" href="/assets/img/favicon.png">
 <title>Dailysport — футбол и ММА: новости, факты, мнения</title>
-<meta name="description" content="Подборка статей и новостей о футболе и ММА: разборы матчей и боёв, трансферы, авторская аналитика и проверенные факты со ссылками на источники.">
+<meta name="description" content="Dailysport — независимое издание о футболе и ММА: разборы боёв и матчей, трансферы, профили бойцов UFC и российских игроков, свои подсчёты и источники.">
 <link rel="canonical" href="https://dailysport.cc/">
 <link rel="alternate" type="application/rss+xml" title="Dailysport — RSS" href="/rss.xml">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -34,7 +34,13 @@
 <meta property="og:url" content="https://dailysport.cc/">
 <meta property="og:image" content="https://dailysport.cc/assets/img/og-default.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/assets/css/style.css">
+<!-- identity:start -->
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111214" media="(prefers-color-scheme: dark)">
+<link rel="preload" href="/assets/fonts/sofia-sans-extra-condensed.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/sofia-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/style.css?v=ed02e5c5">
+<!-- identity:end -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -43,7 +49,7 @@
   "alternateName": ["Daily Sport", "Дейли Спорт", "dailysport.cc"],
   "url": "https://dailysport.cc/",
   "inLanguage": "ru-RU",
-  "description": "Статьи и новости о футболе и ММА: разборы, трансферы, авторская аналитика и проверенные факты."
+  "description": "Dailysport — независимое издание о футболе и ММА: разборы боёв и матчей, трансферы, профили бойцов UFC и российских игроков, свои подсчёты и источники."
 }
 </script>
 <script type="application/ld+json">
@@ -53,7 +59,16 @@
   "@id": "https://dailysport.cc/#organization",
   "name": "Dailysport",
   "url": "https://dailysport.cc/",
-  "description": "Независимое издание о футболе и смешанных единоборствах.",
+  "description": "Dailysport — независимое издание о футболе и ММА: разборы боёв и матчей, трансферы, профили бойцов UFC и российских игроков, свои подсчёты и источники.",
+  "knowsAbout": [
+    "Футбол",
+    "Смешанные единоборства",
+    "UFC",
+    "RAF",
+    "РПЛ",
+    "Сборная России по футболу",
+    "Трансферы"
+  ],
   "logo": "https://dailysport.cc/assets/img/favicon.png",
   "publishingPrinciples": "https://dailysport.cc/about/#kak-sozdayutsya-materialy",
   "correctionsPolicy": "https://dailysport.cc/about/#kak-sozdayutsya-materialy",
@@ -100,7 +115,7 @@
     <img class="lead-img" src="/assets/img/nassau-coliseum-wwe.jpg" alt="Nassau Veterans Memorial Coliseum" width="600" height="400" fetchpriority="high">
     <div class="lead-body">
       <a class="tag tag--mma" href="/mma/">ММА</a>
-      <h2><a href="/mma/chimaev-evans-raf16/">Чимаев — Эванс на RAF 16: что скрывает рекорд 5-0</a></h2>
+      <h2><a href="/mma/chimaev-evans-raf16/">Чимаев — Эванс на RAF 16: что скрывает рекорд <span class="nb">5-0</span></a></h2>
       <p>Сегодня ночью Чимаев защищает кроссовер-пояс против 47-летнего зала славы UFC. Считаем пять побед за 538 секунд, проверяем борцовское прошлое Эванса и объясняем, что меняет подписание Махачева.</p>
       <p class="meta"><time datetime="2026-12-19">19 декабря 2026</time> <span>·</span> <span>Реконструкция</span></p>
     </div>
@@ -151,9 +166,10 @@
         <img class="cover-img" src="/assets/img/sergei-pavlovich-2018.jpg" alt="Сергей Павлович" loading="lazy" width="400" height="250">
       </a>
       <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-12-17">17 декабря 2026</time></p>
-      <h3><a href="/mma/pavlovich-pereira-ufc335/">Павлович — Перейра: почему 28–25 по ударам обманчивы</a></h3>
+      <h3><a href="/mma/pavlovich-pereira-ufc335/">Павлович — Перейра: почему <span class="nb">28–25</span> по ударам обманчивы</a></h3>
       <p>Ударная статистика почти равная, но ключевые секунды решили всё. Разбор по раундам и признание Перейры.</p>
     </article>
+
     <article class="card">
       <a href="/football/zakharyan-pochemu-ne-igraet/" aria-label="Арсен Захарян: почему он не играет в «Реал Сосьедаде»">
         <img class="cover-img" src="/assets/img/zakharyan-real-sociedad-2026.jpg" alt="Арсен Захарян" loading="lazy" width="400" height="250">
@@ -163,472 +179,417 @@
       <p>290 минут, один тайм против «Торренсе», цена потерь и спор агента с испанской прессой.</p>
     </article>
 
+  </div>
+
+  <h2 class="section-title"><a href="/mma/">ММА</a></h2>
+
+  <div class="grid grid--compact">
+
     <article class="card">
       <a href="/mma/tsarukyan-titulnyy-boy/" aria-label="Арман Царукян: когда следующий бой за титул UFC">
         <img class="cover-img" src="/assets/img/arman-tsarukyan-2019.jpg" alt="Арман Царукян" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-12-13">13 декабря 2026</time></p>
+      <p class="meta"><time datetime="2026-12-13">13 декабря 2026</time></p>
       <h3><a href="/mma/tsarukyan-titulnyy-boy/">Арман Царукян: когда следующий бой за титул UFC</a></h3>
-      <p>UFC пообещала шанс, спина прооперирована, но Гэтжи может не вернуться. Три сценария очереди.</p>
     </article>
 
     <article class="card">
       <a href="/mma/prates-morales-ufc-336/" aria-label="Пратес — Моралес: дата боя на UFC 336 и сравнение бойцов">
         <img class="cover-img" src="/assets/img/ufc-octagon-fan-fest-2026.jpg" alt="Октагон UFC" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-12-13">13 декабря 2026</time></p>
+      <p class="meta"><time datetime="2026-12-13">13 декабря 2026</time></p>
       <h3><a href="/mma/prates-morales-ufc-336/">Пратес — Моралес: дата боя на UFC 336 и сравнение бойцов</a></h3>
-      <p>Сухая статистика за Моралеса, разовый урон за Пратеса. Кого цифры делают фаворитом в Торонто.</p>
     </article>
 
     <article class="card">
       <a href="/mma/roman-kopylov/" aria-label="Роман Копылов: рекорд 17-5, нокауты и победа над Адесаньей">
         <img class="cover-img" src="/assets/img/mma-octagon-2.jpg" alt="Октагон UFC" loading="lazy" width="400" height="267">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-12-06">6 декабря 2026</time></p>
-      <h3><a href="/mma/roman-kopylov/">Роман Копылов: рекорд 17-5, нокауты и победа над Адесаньей</a></h3>
-      <p>Все 14 боёв UFC, шесть сорванных поединков и как замена за два-три дня привела к главной победе карьеры.</p>
+      <p class="meta"><time datetime="2026-12-06">6 декабря 2026</time></p>
+      <h3><a href="/mma/roman-kopylov/">Роман Копылов: рекорд <span class="nb">17-5</span>, нокауты и победа над Адесаньей</a></h3>
     </article>
 
     <article class="card">
       <a href="/mma/aleksandr-volkov/" aria-label="Александр Волков: рекорд 41-11 и титульная очередь">
         <img class="cover-img" src="/assets/img/alexander-volkov.jpg" alt="Александр Волков" loading="lazy" width="400" height="346">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-12-01">1 декабря 2026</time></p>
-      <h3><a href="/mma/aleksandr-volkov/">Александр Волков: рекорд 41-11 и титульная очередь UFC</a></h3>
-      <p>Три победы подряд и второе место рейтинга есть, контракта на бой за пояс нет. Все 20 боев и расклад очереди.</p>
-    </article>
-
-    <article class="card">
-      <a href="/football/aleksey-batrakov/" aria-label="Алексей Батраков: статистика, зарплата и цена трансфера">
-        <img class="cover-img" src="/assets/img/aleksey-batrakov.jpg" alt="Алексей Батраков" loading="lazy" width="400" height="250">
-      </a>
-      <p class="meta"><a class="tag tag--football" href="/football/">Футбол</a> <time datetime="2026-12-13">13 декабря 2026</time></p>
-      <h3><a href="/football/aleksey-batrakov/">Алексей Батраков: статистика в «Галатасарае», зарплата и цена трансфера</a></h3>
-      <p>7 голов и 6 передач в 19 матчах, четыре мяча в ЛЧ, €3,25 млн чистыми в год и почему «Галатасарай» хочет поднять отступные до €80 млн.</p>
-    </article>
-
-    <article class="card">
-      <a href="/football/matvei-safonov/" aria-label="Матвей Сафонов: статистика, зарплата в ПСЖ и алименты">
-        <img class="cover-img" src="/assets/img/matvei-safonov.jpg" alt="Матвей Сафонов" loading="lazy" width="400" height="250">
-      </a>
-      <p class="meta"><a class="tag tag--football" href="/football/">Футбол</a> <time datetime="2026-11-22">22 ноября 2026</time></p>
-      <h3><a href="/football/matvei-safonov/">Матвей Сафонов: статистика, зарплата в ПСЖ и дело об алиментах</a></h3>
-      <p>Первый номер ПСЖ с февраля: цифры сезона, четыре пенальти со сломанной рукой, три оценки зарплаты и постановление КС от 17 ноября.</p>
-    </article>
-
-    <article class="card">
-      <a href="/around/samye-dorogie-transfery-2026/" aria-label="Самые дорогие трансферы 2026 года: топ-10 и методология">
-        <img class="cover-img" src="/assets/img/samye-dorogie-transfery.jpg" alt="Морган Роджерс в форме сборной Англии" loading="lazy" width="400" height="250">
-      </a>
-      <p class="meta"><a class="tag tag--around" href="/around/">Около спорта</a> <time datetime="2026-11-22">22 ноября 2026</time></p>
-      <h3><a href="/around/samye-dorogie-transfery-2026/">Самые дорогие трансферы лета-2026: топ-10 и почему списки расходятся</a></h3>
-      <p>Фернандес за €145 млн, британский рекорд Роджерса и подсчёт: 7 из 10 топ-сделок прошли внутри АПЛ.</p>
+      <p class="meta"><time datetime="2026-12-01">1 декабря 2026</time></p>
+      <h3><a href="/mma/aleksandr-volkov/">Александр Волков: рекорд <span class="nb">41-11</span> и титульная очередь UFC</a></h3>
     </article>
 
     <article class="card">
       <a href="/mma/merab-dvalishvili/" aria-label="Мераб Двалишвили: рекорд 21-6, все бои в UFC и что дальше">
         <img class="cover-img" src="/assets/img/merab-dvalishvili-ufc.jpg" alt="Мераб Двалишвили на UFC 316" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-11-15">15 ноября 2026</time></p>
-      <h3><a href="/mma/merab-dvalishvili/">Мераб Двалишвили: рекорд 21-6, все бои в UFC и что дальше после Абу-Даби</a></h3>
-      <p>Все 18 боёв в UFC, 136 проходов в трёх боях с Яном, счёт 3-1 в RAF, деньги и чем для него закончилась драка с Усманом.</p>
+      <p class="meta"><time datetime="2026-11-15">15 ноября 2026</time></p>
+      <h3><a href="/mma/merab-dvalishvili/">Мераб Двалишвили: рекорд <span class="nb">21-6</span>, все бои в UFC и что дальше после Абу-Даби</a></h3>
     </article>
 
     <article class="card">
       <a href="/mma/merab-usman-draka-abu-dabi/" aria-label="Избиение Мераба в Абу-Даби: чем грозит Нурмагомедовым драка в отеле">
         <img class="cover-img" src="/assets/img/usman-nurmagomedov-attack-lead.jpg" alt="Усман Нурмагомедов" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-11-12">12 ноября 2026</time></p>
+      <p class="meta"><time datetime="2026-11-12">12 ноября 2026</time></p>
       <h3><a href="/mma/merab-usman-draka-abu-dabi/">Избиение Мераба в Абу-Даби: чем грозит Нурмагомедовым драка в отеле</a></h3>
-      <p>Усман с группой напал на Двалишвили со спины во время интервью. Хроника инцидента, разбор видео и что ставят на кон Усман, Умар и сам Мераб.</p>
-    </article>
-
-    <article class="card">
-      <a href="/around/nurmagomedovy-posle-draki-s-merabom/" aria-label="Нурмагомедовы после драки с Мерабом: задержание в Абу-Даби, молчание Хабиба и три сценария">
-        <img class="cover-img" src="/assets/img/khabib-2024.jpg" alt="Хабиб Нурмагомедов на пресс-конференции" loading="lazy" width="400" height="250">
-      </a>
-      <p class="meta"><a class="tag tag--around" href="/around/">Около спорта</a> <time datetime="2026-11-12">12 ноября 2026</time></p>
-      <h3><a href="/around/nurmagomedovy-posle-draki-s-merabom/">Нурмагомедовы после драки с Мерабом: задержание, молчание Хабиба и три сценария</a></h3>
-      <p>Участников нападения задержали для опроса. Что грозит по законам ОАЭ, почему общественность на стороне Мераба и как скандал бьет по бренду команды Хабиба.</p>
-    </article>
-
-    <article class="card">
-      <a href="/football/spartak/" aria-label="«Спартак» Москва: сколько раз чемпион, состав 2026/27 и почему команда третья, а не первая">
-        <img class="cover-img" src="/assets/img/spartak-lukoil-arena.jpg" alt="Стадион «Спартака» в Москве" loading="lazy" width="400" height="250">
-      </a>
-      <p class="meta"><a class="tag tag--football" href="/football/">Футбол</a> <time datetime="2026-11-10">10 ноября 2026</time></p>
-      <h3><a href="/football/spartak/">«Спартак» Москва: сколько раз чемпион, состав и почему команда третья</a></h3>
-      <p>22 титула, девятый сезон без золота и подсчёт, который объясняет таблицу: 26 очков из 30 с середняками и 3 из 12 с конкурентами.</p>
     </article>
 
     <article class="card">
       <a href="/mma/petr-yan/" aria-label="Пётр Ян: рекорд 21-5, все бои в UFC и кто следующий после трилогии">
         <img class="cover-img" src="/assets/img/petr-yan-2026.jpg" alt="Пётр Ян" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-11-10">10 ноября 2026</time></p>
-      <h3><a href="/mma/petr-yan/">Пётр Ян: рекорд 21-5, все бои в UFC и кто следующий после трилогии</a></h3>
-      <p>Справочник: 17 боёв в UFC, пять поражений по полочкам, статистика, гонорары и расклад претендентов О'Мэлли, Сонг и Умар.</p>
+      <p class="meta"><time datetime="2026-11-10">10 ноября 2026</time></p>
+      <h3><a href="/mma/petr-yan/">Пётр Ян: рекорд <span class="nb">21-5</span>, все бои в UFC и кто следующий после трилогии</a></h3>
     </article>
 
     <article class="card">
       <a href="/mma/ufc-333/" aria-label="UFC 333: итоги, Ян против Двалишвили по раундам и кто следующий">
         <img class="cover-img" src="/assets/img/volkanovski-ufc-333-itogi.jpg" alt="Александр Волкановски" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-10-25">25 октября 2026</time></p>
+      <p class="meta"><time datetime="2026-10-25">25 октября 2026</time></p>
       <h3><a href="/mma/ufc-333/">UFC 333: итоги, Ян против Двалишвили по раундам и кто следующий</a></h3>
-      <p>Все результаты, трилогия по раундам, первое поражение Евлоева и российский счёт турнира 3:5.</p>
     </article>
 
     <article class="card">
       <a href="/mma/tramp-uait-press-sekretar/" aria-label="Трамп зовёт Уайта в пресс-секретари: Хабиб и Махачев в помощниках">
         <img class="cover-img" src="/assets/img/trump-white-house-ufc.jpg" alt="Дональд Трамп" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-11-07">7 ноября 2026</time></p>
+      <p class="meta"><time datetime="2026-11-07">7 ноября 2026</time></p>
       <h3><a href="/mma/tramp-uait-press-sekretar/">Трамп зовёт Уайта в пресс-секретари: Хабиб и Махачев в помощниках</a></h3>
-      <p>Текст поста, шесть бойцов в списке, вакантное кресло и 25 лет дружбы Уайта с Трампом. Серьёзно это или нет.</p>
-    </article>
-
-    <article class="card">
-      <a href="/football/aleksandr-golovin/" aria-label="Александр Головин: статистика, зарплата в «Монако», сборная">
-        <img class="cover-img" src="/assets/img/aleksandr-golovin.jpg" alt="Александр Головин" loading="lazy" width="400" height="250">
-      </a>
-      <p class="meta"><a class="tag tag--football" href="/football/">Футбол</a> <time datetime="2026-11-03">3 ноября 2026</time></p>
-      <h3><a href="/football/aleksandr-golovin/">Александр Головин: статистика, зарплата в «Монако», сборная</a></h3>
-      <p>Справочник: сезоны в Лиге 1, три оценки зарплаты, 11 травм с 2023 года, все голы за сборную и летние переговоры с «Зенитом».</p>
     </article>
 
     <article class="card">
       <a href="/mma/umar-nurmagomedov/" aria-label="Умар Нурмагомедов: рекорд 20-2, все бои и следующий бой">
         <img class="cover-img" src="/assets/img/umar-nurmagomedov.jpg" alt="Умар Нурмагомедов" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-11-03">3 ноября 2026</time></p>
-      <h3><a href="/mma/umar-nurmagomedov/">Умар Нурмагомедов: рекорд 20-2, все бои и следующий бой</a></h3>
-      <p>Справочник: все 10 боёв в UFC, кому проиграл, родство с Хабибом, рейтинг и борцовская схватка с Фейбером 14 ноября.</p>
+      <p class="meta"><time datetime="2026-11-03">3 ноября 2026</time></p>
+      <h3><a href="/mma/umar-nurmagomedov/">Умар Нурмагомедов: рекорд <span class="nb">20-2</span>, все бои и следующий бой</a></h3>
     </article>
 
     <article class="card">
       <a href="/mma/islam-makhachev/" aria-label="Ислам Махачев: рекорд 29-1 и заявление о последнем бое">
         <img class="cover-img" src="/assets/img/islam-makhachev-2025.jpg" alt="Ислам Махачев" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-11-01">1 ноября 2026</time></p>
-      <h3><a href="/mma/islam-makhachev/">Ислам Махачев: рекорд 29-1 и заявление о последнем бое</a></h3>
-      <p>Справочник: текст поста, хронология срыва UFC 336, все 30 боёв, реакция Уайта и бойцов.</p>
-    </article>
-
-    <article class="card">
-      <a href="/football/arsen-zakharyan/" aria-label="Арсен Захарян: статистика, зарплата и почему не играет">
-        <img class="cover-img" src="/assets/img/arsen-zakharyan-2021.jpg" alt="Арсен Захарян" loading="lazy" width="400" height="250">
-      </a>
-      <p class="meta"><a class="tag tag--football" href="/football/">Футбол</a> <time datetime="2026-12-13">13 декабря 2026</time></p>
-      <h3><a href="/football/arsen-zakharyan/">Арсен Захарян: статистика, зарплата и почему не играет</a></h3>
-      <p>Справочник: здоров, но вне основы «Сосьедада» — 290 минут в сезоне, замена в перерыве против «Торренсе» и вопрос январской аренды.</p>
+      <p class="meta"><time datetime="2026-11-01">1 ноября 2026</time></p>
+      <h3><a href="/mma/islam-makhachev/">Ислам Махачев: рекорд <span class="nb">29-1</span> и заявление о последнем бое</a></h3>
     </article>
 
     <article class="card">
       <a href="/mma/raf-14/" aria-label="RAF 14: пояс Царукяна за 78 секунд, Лоулер без единого балла и первое поражение Берроуза">
         <img class="cover-img" src="/assets/img/robbie-lawler-raf-14.jpg" alt="Робби Лоулер" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-10-25">25 октября 2026</time></p>
+      <p class="meta"><time datetime="2026-10-25">25 октября 2026</time></p>
       <h3><a href="/mma/raf-14/">RAF 14: пояс Царукяна за 78 секунд, Лоулер без единого балла и первое поражение Берроуза</a></h3>
-      <p>Нога на груди Дэниса, 4-0 Чимаева за 6:45 на ковре и счёт бойцов UFC против борцов 14:11. Все результаты и кард RAF Abu Dhabi 14 ноября по городам СНГ.</p>
     </article>
 
     <article class="card">
       <a href="/mma/yan-shorty-flag-rossii-ufc-333/" aria-label="Мераб Двалишвили поцелует флаг России? Петр Ян выйдет на UFC 333 в шортах с триколором">
         <img class="cover-img" src="/assets/img/petr-yan-shorty-flag-ufc-333.jpg" alt="Кастомные шорты Петра Яна с флагом России" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-10-23">23 октября 2026</time></p>
+      <p class="meta"><time datetime="2026-10-23">23 октября 2026</time></p>
       <h3><a href="/mma/yan-shorty-flag-rossii-ufc-333/">Мераб Двалишвили поцелует флаг России? Петр Ян выйдет на UFC 333 в шортах с триколором</a></h3>
-      <p>UFC и Venum пришили триколор на штанину чемпиона за четыре дня до трилогии. При 49 попытках тейкдауна в первом бою лицо Мераба гарантированно окажется у флага.</p>
     </article>
 
     <article class="card">
       <a href="/mma/movsar-evloev-vse-boi-ufc-statistika/" aria-label="Все бои Мовсара Евлоева в UFC: 10 решений из 10, 160 минут в клетке и что это значит перед Волкановски">
         <img class="cover-img" src="/assets/img/movsar-evloev-m1.jpg" alt="Мовсар Евлоев" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-10-19">19 октября 2026</time></p>
+      <p class="meta"><time datetime="2026-10-19">19 октября 2026</time></p>
       <h3><a href="/mma/movsar-evloev-vse-boi-ufc-statistika/">Все бои Мовсара Евлоева в UFC: 10 решений из 10, 160 минут в клетке и что это значит перед Волкановски</a></h3>
-      <p>625 ударов против 448, 51 тейкдаун и 28 судейских записок из 30: статистика каждого боя Евлоева, общий соперник с Волкановски и все срывы боёв.</p>
-    </article>
-
-    <article class="card">
-      <a href="/football/pochemu-sbornaya-rossii-35-mesto-reyting-fifa/" aria-label="Почему сборная России 35-я в рейтинге ФИФА: расчёт по формуле">
-        <img class="cover-img" src="/assets/img/infantino-fifa-rossiya.jpg" alt="Джанни Инфантино" loading="lazy" width="400" height="250">
-      </a>
-      <p class="meta"><a class="tag tag--football" href="/football/">Футбол</a> <time datetime="2026-10-17">17 октября 2026</time></p>
-      <h3><a href="/football/pochemu-sbornaya-rossii-35-mesto-reyting-fifa/">Почему сборная России 35-я в рейтинге ФИФА: расчёт по формуле</a></h3>
-      <p>Собственный расчёт по формуле SUM: сколько баллов даёт победа над Испанией, ничья с равным и поражение от слабого — и почему рейтинг не падает без турниров.</p>
-    </article>
-
-    <article class="card">
-      <a href="/football/skolko-stoit-sbornaya-rossii-cena-igrokov-karpina/" aria-label="Сколько стоит сборная России: €252,8 млн и цена каждого игрока Карпина">
-        <img class="cover-img" src="/assets/img/karpin-sbornaya-cena.jpg" alt="Валерий Карпин на пресс-конференции" loading="lazy" width="400" height="250">
-      </a>
-      <p class="meta"><a class="tag tag--football" href="/football/">Футбол</a> <time datetime="2026-10-12">12 октября 2026</time></p>
-      <h3><a href="/football/skolko-stoit-sbornaya-rossii-cena-igrokov-karpina/">Сколько стоит сборная России: €252,8 млн и цена каждого игрока Карпина</a></h3>
-      <p>Все 27 игроков по Transfermarkt, стоимость по линиям и клубам, сравнение с Нигерией, Ираном и «Зенитом». Вратари стоят дороже восьми защитников.</p>
     </article>
 
     <article class="card">
       <a href="/mma/boytsy-ufc-v-borbe-raf-vse-shvatki-schet/" aria-label="Бойцы UFC против борцов в RAF: все 41 схватка, счёт 12:11 — и 6:11 без Царукяна и Чимаева">
         <img class="cover-img" src="/assets/img/colby-covington-raf.jpg" alt="Колби Ковингтон" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-10-12">12 октября 2026</time></p>
+      <p class="meta"><time datetime="2026-10-12">12 октября 2026</time></p>
       <h3><a href="/mma/boytsy-ufc-v-borbe-raf-vse-shvatki-schet/">Бойцы UFC против борцов в RAF: все 41 схватка, счёт 12:11 — и 6:11 без Царукяна и Чимаева</a></h3>
-      <p>Сводная таблица всех схваток бойцов UFC в лиге вольной борьбы: личные рекорды, самые быстрые туше, правила RAF и кто владеет лигой.</p>
     </article>
 
     <article class="card">
       <a href="/mma/khamzat-chimaev-vse-boi-statistika/" aria-label="Все бои Хамзата Чимаева в UFC и RAF: финиши по секундам, 98 минут в клетке и что говорят цифры">
         <img class="cover-img" src="/assets/img/chimaev-fightstat-ufc319.jpg" alt="Статистика Чимаева перед UFC 319" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-10-05">5 октября 2026</time></p>
+      <p class="meta"><time datetime="2026-10-05">5 октября 2026</time></p>
       <h3><a href="/mma/khamzat-chimaev-vse-boi-statistika/">Все бои Хамзата Чимаева в UFC и RAF: финиши по секундам, 98 минут в клетке и что говорят цифры</a></h3>
-      <p>Шесть финишей — меньше 19 минут, четыре решения — 80. Таблица всех боёв с длительностью, рейтинг финишей и почему против элиты Чимаев идёт на очки.</p>
-    </article>
-
-    <article class="card">
-      <a href="/around/pochemu-ronaldu-ushel-iz-sbornoy-portugalii/" aria-label="Почему Роналду ушёл из сборной Португалии: конфликт с Жезушем, 30 дней дисквалификации и вернётся ли он в ноябре">
-        <img class="cover-img" src="/assets/img/ronaldo-sbornaya-portugalii.jpg" alt="Криштиану Роналду в форме сборной Португалии" loading="lazy" width="400" height="250">
-      </a>
-      <p class="meta"><a class="tag tag--around" href="/around/">Около спорта</a> <time datetime="2026-10-05">5 октября 2026</time></p>
-      <h3><a href="/around/pochemu-ronaldu-ushel-iz-sbornoy-portugalii/">Почему Роналду ушёл из сборной Португалии: конфликт с Жезушем, 30 дней дисквалификации и вернётся ли он в ноябре</a></h3>
-      <p>Обновлено 20 октября: FPF дисквалифицировала Роналду на 30 дней и оштрафовала на 255 €. Считаем наказание по регламенту, версия Роналду и сыграет ли он 14 ноября.</p>
-    </article>
-
-    <article class="card">
-      <a href="/football/zenit/" aria-label="«Зенит»: сколько раз чемпион, состав 2026/27, таблица и матч с «Краснодаром» 10 октября">
-        <img class="cover-img" src="/assets/img/zenit-gazprom-arena.jpg" alt="«Газпром Арена» во время матча «Зенита»" loading="lazy" width="400" height="250">
-      </a>
-      <p class="meta"><a class="tag tag--football" href="/football/">Футбол</a> <time datetime="2026-10-04">4 октября 2026</time></p>
-      <h3><a href="/football/zenit/">«Зенит»: сколько раз чемпион, состав 2026/27, таблица и матч с «Краснодаром» 10 октября</a></h3>
-      <p>Справочник: 11 титулов, Кубок УЕФА-2008, пятое место при лучшей атаке лиги, трансферы лета и календарь до ноября.</p>
     </article>
 
     <article class="card">
       <a href="/mma/khamzat-chimaev/" aria-label="Хамзат Чимаев: рекорд 15-1, рост, вес и следующий бой — Уайдман 14 ноября">
         <img class="cover-img" src="/assets/img/khamzat-chimaev.jpg" alt="Хамзат Чимаев" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-10-04">4 октября 2026</time></p>
-      <h3><a href="/mma/khamzat-chimaev/">Хамзат Чимаев: рекорд 15-1, рост, вес и следующий бой — Уайдман 14 ноября</a></h3>
-      <p>Справочник: все бои в UFC, поражение Стрикленду, 4-0 в RAF и титульная схватка с Уайдманом в Абу-Даби вместо снявшегося Ковингтона.</p>
-    </article>
-
-    <article class="card">
-      <a href="/football/sbornaya-rossii/" aria-label="Сборная России: рейтинг ФИФА, состав и матчи с Узбекистаном и Венесуэлой">
-        <img class="cover-img" src="/assets/img/sbornaya-rossii-golovin.jpg" alt="Александр Головин в форме сборной России" loading="lazy" width="400" height="250">
-      </a>
-      <p class="meta"><a class="tag tag--football" href="/football/">Футбол</a> <time datetime="2026-09-28">28 сентября 2026</time></p>
-      <h3><a href="/football/sbornaya-rossii/">Сборная России: рейтинг ФИФА, состав и матчи с Узбекистаном и Венесуэлой</a></h3>
-      <p>Справочник: 35-е место ФИФА, 28 игроков Карпина без Соболева и Глушенкова, время матчей 12 и 17 ноября, все игры 2025–2026.</p>
-    </article>
-
-    <article class="card">
-      <a href="/football/kogda-rossiyu-dopustyat-k-futbolu-fifa-uefa/" aria-label="Когда Россию допустят к футболу: что решили ФИФА и УЕФА после снятия ограничений МОК и что с Евро-2028">
-        <img class="cover-img" src="/assets/img/uefa-nyon-dopusk-rossii.jpg" alt="Берег Женевского озера в Ньоне" loading="lazy" width="400" height="250">
-      </a>
-      <p class="meta"><a class="tag tag--football" href="/football/">Футбол</a> <time datetime="2026-09-28">28 сентября 2026</time></p>
-      <h3><a href="/football/kogda-rossiyu-dopustyat-k-futbolu-fifa-uefa/">Когда Россию допустят к футболу: что решили ФИФА и УЕФА после снятия ограничений МОК и что с Евро-2028</a></h3>
-      <p>МОК снял ограничения 7 июля, Инфантино за возвращение, Чеферин — «не раньше конца конфликта». Хронология с 2022 года, пропущенные турниры и дедлайн отбора к Евро-2028.</p>
-    </article>
-
-    <article class="card">
-      <a href="/football/rossiya-namibiya-3-oktyabrya-vo-skolko-gde-smotret-bilety/" aria-label="Россия — Намибия 3 октября: во сколько матч в Екатеринбурге, где смотреть, билеты и кто такие «Храбрые воины»">
-        <img class="cover-img" src="/assets/img/rossiya-namibiya-ekaterinburg.jpg" alt="«Екатеринбург Арена»" loading="lazy" width="400" height="250">
-      </a>
-      <p class="meta"><a class="tag tag--football" href="/football/">Футбол</a> <time datetime="2026-09-28">28 сентября 2026</time></p>
-      <h3><a href="/football/rossiya-namibiya-3-oktyabrya-vo-skolko-gde-smotret-bilety/">Россия — Намибия 3 октября: во сколько матч в Екатеринбурге, где смотреть, билеты и кто такие «Храбрые воины»</a></h3>
-      <p>18:00 МСК, первый матч сборной в Екатеринбурге и первая встреча с Намибией. Время по пяти поясам, Первый канал и Okko, билеты без Fan ID и что за соперник.</p>
+      <p class="meta"><time datetime="2026-10-04">4 октября 2026</time></p>
+      <h3><a href="/mma/khamzat-chimaev/">Хамзат Чимаев: рекорд <span class="nb">15-1</span>, рост, вес и следующий бой — Уайдман 14 ноября</a></h3>
     </article>
 
     <article class="card">
       <a href="/mma/ufc-332-vo-skolko-msk-kard-silva-van-cun-kopylov/" aria-label="UFC 332: во сколько по МСК и Алматы, полный кард Силва — Ван Цун и где смотреть">
         <img class="cover-img" src="/assets/img/figueiredo-ufc-332.jpg" alt="Дейвесон Фигередо" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-09-25">25 сентября 2026</time></p>
+      <p class="meta"><time datetime="2026-09-25">25 сентября 2026</time></p>
       <h3><a href="/mma/ufc-332-vo-skolko-msk-kard-silva-van-cun-kopylov/">UFC 332: во сколько по МСК и Алматы, полный кард Силва — Ван Цун и где смотреть</a></h3>
-      <p>Основной кард в 03:00 МСК в ночь на 4 октября. Пояс Шевченко разыграют без Шевченко, Фигередо против Тэлботта, Копылов закрывает основной кард. Все 13 боёв по пяти поясам СНГ.</p>
-    </article>
-
-    <article class="card">
-      <a href="/football/rpl-10-tur-raspisanie-vo-skolko-9-11-oktyabrya-krasnodar-zenit/" aria-label="РПЛ 10-й тур 9–11 октября: когда «Краснодар» — «Зенит», во сколько все матчи и таблица перед туром">
-        <img class="cover-img" src="/assets/img/krasnodar-zenit-rpl-10-tur.jpg" alt="Стадион «Краснодар»" loading="lazy" width="400" height="250">
-      </a>
-      <p class="meta"><a class="tag tag--football" href="/football/">Футбол</a> <time datetime="2026-09-25">25 сентября 2026</time></p>
-      <h3><a href="/football/rpl-10-tur-raspisanie-vo-skolko-9-11-oktyabrya-krasnodar-zenit/">РПЛ 10-й тур 9–11 октября: когда «Краснодар» — «Зенит», во сколько все матчи и таблица перед туром</a></h3>
-      <p>«Краснодар» — «Зенит» 10 октября в 19:30 МСК. Все восемь матчей по четырём поясам, три очка между первым и пятым местом и почему матч нужнее лидеру, чем чемпиону.</p>
-    </article>
-
-    <article class="card">
-      <a href="/football/rossiya-nigeriya-6-oktyabrya-vo-skolko-gde-smotret-sostav/" aria-label="Россия — Нигерия 6 октября: во сколько матч, где смотреть, состав и сыграет ли Осимхен">
-        <img class="cover-img" src="/assets/img/osimhen-nigeria-rossiya.jpg" alt="Виктор Осимхен" loading="lazy" width="400" height="250">
-      </a>
-      <p class="meta"><a class="tag tag--football" href="/football/">Футбол</a> <time datetime="2026-09-25">25 сентября 2026</time></p>
-      <h3><a href="/football/rossiya-nigeriya-6-oktyabrya-vo-skolko-gde-smotret-sostav/">Россия — Нигерия 6 октября: во сколько матч, где смотреть, состав и сыграет ли Осимхен</a></h3>
-      <p>19:00 МСК в Нижнем Новгороде, Первый канал и Okko, билеты от 500 рублей. Итоговая заявка России, травма Осимхена и что было в прошлом 1:1 в «Лужниках».</p>
     </article>
 
     <article class="card">
       <a href="/mma/valentina-shevchenko/" aria-label="Валентина Шевченко: почему освободила титул UFC, рекорд и когда следующий бой">
         <img class="cover-img" src="/assets/img/valentina-shevchenko.jpg" alt="Валентина Шевченко" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-09-25">25 сентября 2026</time></p>
+      <p class="meta"><time datetime="2026-09-25">25 сентября 2026</time></p>
       <h3><a href="/mma/valentina-shevchenko/">Валентина Шевченко: почему освободила титул UFC, рекорд и когда следующий бой</a></h3>
-      <p>Надрыв связок плеча, пауза около года, 26-4-1 и девять защит. Справочник по «Пуле» и что будет с поясом после UFC 332.</p>
     </article>
 
     <article class="card">
       <a href="/mma/ufc-331-rezultaty-vseh-boev-bonusy-carukyan-nokaut-ruffi/" aria-label="UFC 331: результаты всех боёв, бонусы и получит ли Царукян титульный бой">
         <img class="cover-img" src="/assets/img/ruffy-ufc-331.jpg" alt="Маурисио Руффи" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-09-21">21 сентября 2026</time></p>
+      <p class="meta"><time datetime="2026-09-21">21 сентября 2026</time></p>
       <h3><a href="/mma/ufc-331-rezultaty-vseh-boev-bonusy-carukyan-nokaut-ruffi/">UFC 331: результаты всех боёв, бонусы и получит ли Царукян титульный бой</a></h3>
-      <p>Ван удержал титул по спорным запискам, Царукян нокаутировал Руффи локтями на 4:56, Стивесон продержался 12 секунд. Четыре бонуса и ответ Уайта про Гэтжи.</p>
     </article>
 
     <article class="card">
       <a href="/mma/arman-tsarukyan/" aria-label="Арман Царукян: рекорд 24-3, рост и вес, схватка с Грейси 14 ноября">
         <img class="cover-img" src="/assets/img/arman-tsarukyan.jpg" alt="Арман Царукян" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-09-17">17 сентября 2026</time></p>
-      <h3><a href="/mma/arman-tsarukyan/">Арман Царукян: рекорд 24-3, рост и вес, схватка с Грейси 14 ноября</a></h3>
-      <p>Справочник: все бои в UFC, пояс RAF, схватка с Нейманом Грейси 14 ноября в 19:00 МСК и когда титульный бой с Гэтжи.</p>
+      <p class="meta"><time datetime="2026-09-17">17 сентября 2026</time></p>
+      <h3><a href="/mma/arman-tsarukyan/">Арман Царукян: рекорд <span class="nb">24-3</span>, рост и вес, схватка с Грейси 14 ноября</a></h3>
     </article>
 
     <article class="card">
       <a href="/mma/ufc-fight-night-26-sentyabrya-rosas-barcelos-vo-skolko-msk-kard/" aria-label="UFC Fight Night 26 сентября: во сколько по МСК и Алматы, кард Росас — Барселос">
         <img class="cover-img" src="/assets/img/raul-rosas-jr-ufc.jpg" alt="Рауль Росас-младший" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-09-17">17 сентября 2026</time></p>
+      <p class="meta"><time datetime="2026-09-17">17 сентября 2026</time></p>
       <h3><a href="/mma/ufc-fight-night-26-sentyabrya-rosas-barcelos-vo-skolko-msk-kard/">UFC Fight Night 26 сентября: во сколько по МСК и Алматы, кард Росас — Барселос</a></h3>
-      <p>Основной кард в 03:00 МСК (05:00 Алматы) в ночь на воскресенье, только Fight Pass. Полный кард и финал TUF 34: киргиз Акылбек уулу против азербайджанца Османлы за контракт.</p>
     </article>
 
     <article class="card">
       <a href="/mma/zhan-silva-posle-delgado-titulnyy-boy-ili-sterling/" aria-label="Жан Силва после Дельгадо: титульный бой или Стерлинг в MSG">
         <img class="cover-img" src="/assets/img/sterling-silva-ufc.jpg" alt="Алджамейн Стерлинг" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-09-14">14 сентября 2026</time></p>
+      <p class="meta"><time datetime="2026-09-14">14 сентября 2026</time></p>
       <h3><a href="/mma/zhan-silva-posle-delgado-titulnyy-boy-ili-sterling/">Жан Силва после Дельгадо: титульный бой или Стерлинг в MSG</a></h3>
-      <p>Удушение в 3-м раунде, бонус, поход к Кэмпбеллу за поясом — и удалённый пост Стерлинга про MSG 14 ноября. Почему UFC решит не раньше 24 октября.</p>
     </article>
 
     <article class="card">
       <a href="/mma/pereira-gane-revansh-kogda-vozmozhen-i-chto-meshaet/" aria-label="Перейра — Ган 2: когда возможен реванш и что мешает">
         <img class="cover-img" src="/assets/img/alex-pereira-gane.jpg" alt="Алекс Перейра" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-09-09">9 сентября 2026</time></p>
+      <p class="meta"><time datetime="2026-09-09">9 сентября 2026</time></p>
       <h3><a href="/mma/pereira-gane-revansh-kogda-vozmozhen-i-chto-meshaet/">Перейра — Ган 2: когда возможен реванш и что мешает</a></h3>
-      <p>Перейра говорит «состоится», UFC молчит, Аспиналл 319 дней без допуска врачей. Свободные даты — только UFC 334 и 335.</p>
     </article>
 
     <article class="card">
       <a href="/mma/michael-page-ukhodit-iz-ufc-pochemu-ne-prodlili-kontrakt/" aria-label="Пейдж уходит из UFC: почему не продлили контракт и что дальше">
         <img class="cover-img" src="/assets/img/michael-page-ufc.jpg" alt="Майкл Пейдж" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-09-09">9 сентября 2026</time></p>
+      <p class="meta"><time datetime="2026-09-09">9 сентября 2026</time></p>
       <h3><a href="/mma/michael-page-ukhodit-iz-ufc-pochemu-ne-prodlili-kontrakt/">Пейдж уходит из UFC: почему не продлили контракт и что дальше</a></h3>
-      <p>Четыре победы подряд, 5-1 в октагоне — и вылет из рейтинга через два дня. Уайт: «В чём путаница?». Пейдж всё понял ещё в Париже.</p>
     </article>
 
     <article class="card">
       <a href="/mma/chimaev-berns-raf-13-kogda-vo-skolko-gde-smotret/" aria-label="Чимаев — Бёрнс на RAF 13: во сколько по МСК и где смотреть">
         <img class="cover-img" src="/assets/img/gilbert-burns-raf.jpg" alt="Гилберт Бёрнс" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-09-07">7 сентября 2026</time></p>
+      <p class="meta"><time datetime="2026-09-07">7 сентября 2026</time></p>
       <h3><a href="/mma/chimaev-berns-raf-13-kogda-vo-skolko-gde-smotret/">Чимаев — Бёрнс на RAF 13: во сколько по МСК и где смотреть</a></h3>
-      <p>03:00 МСК 19 сентября, Майами, вольная борьба по правилам RAF. Второй раунд их истории после UFC 273 — теперь на ковре.</p>
     </article>
 
     <article class="card">
       <a href="/mma/noche-ufc-12-sentyabrya-vo-skolko-kard-silva-delgado/" aria-label="Noche UFC 12 сентября: во сколько по Москве и кто в карде">
         <img class="cover-img" src="/assets/img/brandon-moreno-noche-ufc.jpg" alt="Брэндон Морено" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-09-06">6 сентября</time></p>
+      <p class="meta"><time datetime="2026-09-06">6 сентября</time></p>
       <h3><a href="/mma/noche-ufc-12-sentyabrya-vo-skolko-kard-silva-delgado/">Noche UFC 12 сентября: во сколько по Москве и кто в карде</a></h3>
-      <p>Основной кард в полночь по Москве, Силва — Дельгадо вместо Родригеса, Морено, Грассо, Блэйдс и Салихов в прелимах.</p>
-    </article>
-
-    <article class="card">
-      <a href="/football/sbornaya-rossii-iran-kogo-vyzval-karpin-kogda-match/" aria-label="Россия — Иран: кого вызвал Карпин и когда матч в Казани">
-        <img class="cover-img" src="/assets/img/karpin-sbornaya-iran.jpg" alt="Валерий Карпин" loading="lazy" width="400" height="250">
-      </a>
-      <p class="meta"><a class="tag tag--football" href="/football/">Футбол</a> <time datetime="2026-09-06">6 сентября</time></p>
-      <h3><a href="/football/sbornaya-rossii-iran-kogo-vyzval-karpin-kogda-match/">Россия — Иран: кого вызвал Карпин и когда матч в Казани</a></h3>
-      <p>38 фамилий, пять легионеров, четыре возможных дебютанта и Захарян с тремя минутами за сезон. Матч — 29 сентября.</p>
     </article>
 
     <article class="card">
       <a href="/mma/chimaev-vudli-rezultat-raf-moscow-kto-sleduyushiy/" aria-label="Чимаев — Вудли: результат RAF Moscow и кто следующий">
         <img class="cover-img" src="/assets/img/tyron-woodley-raf.jpg" alt="Тайрон Вудли" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-09-06">6 сентября</time></p>
+      <p class="meta"><time datetime="2026-09-06">6 сентября</time></p>
       <h3><a href="/mma/chimaev-vudli-rezultat-raf-moscow-kto-sleduyushiy/">Чимаев — Вудли: результат RAF Moscow и кто следующий</a></h3>
-      <p>94 секунды, бросок и туше в Мытищах. Через две недели — Бёрнс в Майами, а в UFC всё ещё тишина.</p>
-    </article>
-
-    <article class="card">
-      <a href="/football/chelsea-camara-monaco-sorval-transfer-dedlayn/" aria-label="«Монако» сорвал переход Камары в «Челси» за £47 млн">
-        <img class="cover-img" src="/assets/img/lamine-camara-chelsea.jpg" alt="Ламин Камара" loading="lazy" width="400" height="250">
-      </a>
-      <p class="meta"><a class="tag tag--football" href="/football/">Футбол</a> <time datetime="2026-09-03">3 сентября</time></p>
-      <h3><a href="/football/chelsea-camara-monaco-sorval-transfer-dedlayn/">«Монако» сорвал переход Камары в «Челси» за £47 млн</a></h3>
-      <p>«Челси» продал Фернандеса, договорился о замене — и получил письмо после 23:00. Хронология худшего часа дедлайна.</p>
     </article>
 
     <article class="card">
       <a href="/mma/chimaev-borralho-caio-otvet-ufc-334/" aria-label="Чимаев ответил Борральо одним словом: бой на UFC 334?">
         <img class="cover-img" src="/assets/img/caio-borralho.jpg" alt="Кайо Борральо" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--mma" href="/mma/">ММА</a> <time datetime="2026-09-03">3 сентября</time></p>
+      <p class="meta"><time datetime="2026-09-03">3 сентября</time></p>
       <h3><a href="/mma/chimaev-borralho-caio-otvet-ufc-334/">Чимаев ответил Борральо одним словом: бой на UFC 334?</a></h3>
-      <p>«Caio 🫡» в X, два варианта даты от бразильца и два борцовских матча Чимаева в сентябре. UFC пока молчит.</p>
+    </article>
+
+  </div>
+
+  <h2 class="section-title"><a href="/football/">Футбол</a></h2>
+
+  <div class="grid grid--compact">
+
+    <article class="card">
+      <a href="/football/aleksey-batrakov/" aria-label="Алексей Батраков: статистика, зарплата и цена трансфера">
+        <img class="cover-img" src="/assets/img/aleksey-batrakov.jpg" alt="Алексей Батраков" loading="lazy" width="400" height="250">
+      </a>
+      <p class="meta"><time datetime="2026-12-13">13 декабря 2026</time></p>
+      <h3><a href="/football/aleksey-batrakov/">Алексей Батраков: статистика в «Галатасарае», зарплата и цена трансфера</a></h3>
+    </article>
+
+    <article class="card">
+      <a href="/football/matvei-safonov/" aria-label="Матвей Сафонов: статистика, зарплата в ПСЖ и алименты">
+        <img class="cover-img" src="/assets/img/matvei-safonov.jpg" alt="Матвей Сафонов" loading="lazy" width="400" height="250">
+      </a>
+      <p class="meta"><time datetime="2026-11-22">22 ноября 2026</time></p>
+      <h3><a href="/football/matvei-safonov/">Матвей Сафонов: статистика, зарплата в ПСЖ и дело об алиментах</a></h3>
+    </article>
+
+    <article class="card">
+      <a href="/football/spartak/" aria-label="«Спартак» Москва: сколько раз чемпион, состав 2026/27 и почему команда третья, а не первая">
+        <img class="cover-img" src="/assets/img/spartak-lukoil-arena.jpg" alt="Стадион «Спартака» в Москве" loading="lazy" width="400" height="250">
+      </a>
+      <p class="meta"><time datetime="2026-11-10">10 ноября 2026</time></p>
+      <h3><a href="/football/spartak/">«Спартак» Москва: сколько раз чемпион, состав и почему команда третья</a></h3>
+    </article>
+
+    <article class="card">
+      <a href="/football/aleksandr-golovin/" aria-label="Александр Головин: статистика, зарплата в «Монако», сборная">
+        <img class="cover-img" src="/assets/img/aleksandr-golovin.jpg" alt="Александр Головин" loading="lazy" width="400" height="250">
+      </a>
+      <p class="meta"><time datetime="2026-11-03">3 ноября 2026</time></p>
+      <h3><a href="/football/aleksandr-golovin/">Александр Головин: статистика, зарплата в «Монако», сборная</a></h3>
+    </article>
+
+    <article class="card">
+      <a href="/football/arsen-zakharyan/" aria-label="Арсен Захарян: статистика, зарплата и почему не играет">
+        <img class="cover-img" src="/assets/img/arsen-zakharyan-2021.jpg" alt="Арсен Захарян" loading="lazy" width="400" height="250">
+      </a>
+      <p class="meta"><time datetime="2026-12-13">13 декабря 2026</time></p>
+      <h3><a href="/football/arsen-zakharyan/">Арсен Захарян: статистика, зарплата и почему не играет</a></h3>
+    </article>
+
+    <article class="card">
+      <a href="/football/pochemu-sbornaya-rossii-35-mesto-reyting-fifa/" aria-label="Почему сборная России 35-я в рейтинге ФИФА: расчёт по формуле">
+        <img class="cover-img" src="/assets/img/infantino-fifa-rossiya.jpg" alt="Джанни Инфантино" loading="lazy" width="400" height="250">
+      </a>
+      <p class="meta"><time datetime="2026-10-17">17 октября 2026</time></p>
+      <h3><a href="/football/pochemu-sbornaya-rossii-35-mesto-reyting-fifa/">Почему сборная России 35-я в рейтинге ФИФА: расчёт по формуле</a></h3>
+    </article>
+
+    <article class="card">
+      <a href="/football/skolko-stoit-sbornaya-rossii-cena-igrokov-karpina/" aria-label="Сколько стоит сборная России: €252,8 млн и цена каждого игрока Карпина">
+        <img class="cover-img" src="/assets/img/karpin-sbornaya-cena.jpg" alt="Валерий Карпин на пресс-конференции" loading="lazy" width="400" height="250">
+      </a>
+      <p class="meta"><time datetime="2026-10-12">12 октября 2026</time></p>
+      <h3><a href="/football/skolko-stoit-sbornaya-rossii-cena-igrokov-karpina/">Сколько стоит сборная России: €252,8 млн и цена каждого игрока Карпина</a></h3>
+    </article>
+
+    <article class="card">
+      <a href="/football/zenit/" aria-label="«Зенит»: сколько раз чемпион, состав 2026/27, таблица и матч с «Краснодаром» 10 октября">
+        <img class="cover-img" src="/assets/img/zenit-gazprom-arena.jpg" alt="«Газпром Арена» во время матча «Зенита»" loading="lazy" width="400" height="250">
+      </a>
+      <p class="meta"><time datetime="2026-10-04">4 октября 2026</time></p>
+      <h3><a href="/football/zenit/">«Зенит»: сколько раз чемпион, состав 2026/27, таблица и матч с «Краснодаром» 10 октября</a></h3>
+    </article>
+
+    <article class="card">
+      <a href="/football/sbornaya-rossii/" aria-label="Сборная России: рейтинг ФИФА, состав и матчи с Узбекистаном и Венесуэлой">
+        <img class="cover-img" src="/assets/img/sbornaya-rossii-golovin.jpg" alt="Александр Головин в форме сборной России" loading="lazy" width="400" height="250">
+      </a>
+      <p class="meta"><time datetime="2026-09-28">28 сентября 2026</time></p>
+      <h3><a href="/football/sbornaya-rossii/">Сборная России: рейтинг ФИФА, состав и матчи с Узбекистаном и Венесуэлой</a></h3>
+    </article>
+
+    <article class="card">
+      <a href="/football/kogda-rossiyu-dopustyat-k-futbolu-fifa-uefa/" aria-label="Когда Россию допустят к футболу: что решили ФИФА и УЕФА после снятия ограничений МОК и что с Евро-2028">
+        <img class="cover-img" src="/assets/img/uefa-nyon-dopusk-rossii.jpg" alt="Берег Женевского озера в Ньоне" loading="lazy" width="400" height="250">
+      </a>
+      <p class="meta"><time datetime="2026-09-28">28 сентября 2026</time></p>
+      <h3><a href="/football/kogda-rossiyu-dopustyat-k-futbolu-fifa-uefa/">Когда Россию допустят к футболу: что решили ФИФА и УЕФА после снятия ограничений МОК и что с Евро-2028</a></h3>
+    </article>
+
+    <article class="card">
+      <a href="/football/rossiya-namibiya-3-oktyabrya-vo-skolko-gde-smotret-bilety/" aria-label="Россия — Намибия 3 октября: во сколько матч в Екатеринбурге, где смотреть, билеты и кто такие «Храбрые воины»">
+        <img class="cover-img" src="/assets/img/rossiya-namibiya-ekaterinburg.jpg" alt="«Екатеринбург Арена»" loading="lazy" width="400" height="250">
+      </a>
+      <p class="meta"><time datetime="2026-09-28">28 сентября 2026</time></p>
+      <h3><a href="/football/rossiya-namibiya-3-oktyabrya-vo-skolko-gde-smotret-bilety/">Россия — Намибия 3 октября: во сколько матч в Екатеринбурге, где смотреть, билеты и кто такие «Храбрые воины»</a></h3>
+    </article>
+
+    <article class="card">
+      <a href="/football/rpl-10-tur-raspisanie-vo-skolko-9-11-oktyabrya-krasnodar-zenit/" aria-label="РПЛ 10-й тур 9–11 октября: когда «Краснодар» — «Зенит», во сколько все матчи и таблица перед туром">
+        <img class="cover-img" src="/assets/img/krasnodar-zenit-rpl-10-tur.jpg" alt="Стадион «Краснодар»" loading="lazy" width="400" height="250">
+      </a>
+      <p class="meta"><time datetime="2026-09-25">25 сентября 2026</time></p>
+      <h3><a href="/football/rpl-10-tur-raspisanie-vo-skolko-9-11-oktyabrya-krasnodar-zenit/">РПЛ 10-й тур <span class="nb">9–11</span> октября: когда «Краснодар» — «Зенит», во сколько все матчи и таблица перед туром</a></h3>
+    </article>
+
+    <article class="card">
+      <a href="/football/rossiya-nigeriya-6-oktyabrya-vo-skolko-gde-smotret-sostav/" aria-label="Россия — Нигерия 6 октября: во сколько матч, где смотреть, состав и сыграет ли Осимхен">
+        <img class="cover-img" src="/assets/img/osimhen-nigeria-rossiya.jpg" alt="Виктор Осимхен" loading="lazy" width="400" height="250">
+      </a>
+      <p class="meta"><time datetime="2026-09-25">25 сентября 2026</time></p>
+      <h3><a href="/football/rossiya-nigeriya-6-oktyabrya-vo-skolko-gde-smotret-sostav/">Россия — Нигерия 6 октября: во сколько матч, где смотреть, состав и сыграет ли Осимхен</a></h3>
+    </article>
+
+    <article class="card">
+      <a href="/football/sbornaya-rossii-iran-kogo-vyzval-karpin-kogda-match/" aria-label="Россия — Иран: кого вызвал Карпин и когда матч в Казани">
+        <img class="cover-img" src="/assets/img/karpin-sbornaya-iran.jpg" alt="Валерий Карпин" loading="lazy" width="400" height="250">
+      </a>
+      <p class="meta"><time datetime="2026-09-06">6 сентября</time></p>
+      <h3><a href="/football/sbornaya-rossii-iran-kogo-vyzval-karpin-kogda-match/">Россия — Иран: кого вызвал Карпин и когда матч в Казани</a></h3>
+    </article>
+
+    <article class="card">
+      <a href="/football/chelsea-camara-monaco-sorval-transfer-dedlayn/" aria-label="«Монако» сорвал переход Камары в «Челси» за £47 млн">
+        <img class="cover-img" src="/assets/img/lamine-camara-chelsea.jpg" alt="Ламин Камара" loading="lazy" width="400" height="250">
+      </a>
+      <p class="meta"><time datetime="2026-09-03">3 сентября</time></p>
+      <h3><a href="/football/chelsea-camara-monaco-sorval-transfer-dedlayn/">«Монако» сорвал переход Камары в «Челси» за £47 млн</a></h3>
     </article>
 
     <article class="card">
       <a href="/football/barcelona-rayo-5-2-yamal-raphinha-dubli/" aria-label="«Барселона» — «Райо» 5:2: дубли Ямаля и Рафиньи">
         <img class="cover-img" src="/assets/img/yamal-raphinha-rayo.jpg" alt="Ламин Ямаль" loading="lazy" width="400" height="250">
       </a>
-      <p class="meta"><a class="tag tag--football" href="/football/">Футбол</a> <time datetime="2026-09-03">3 сентября</time></p>
+      <p class="meta"><time datetime="2026-09-03">3 сентября</time></p>
       <h3><a href="/football/barcelona-rayo-5-2-yamal-raphinha-dubli/">«Барселона» — «Райо» 5:2: дубли Ямаля и Рафиньи</a></h3>
-      <p>50-й гол Ямаля, пять мячей Рафиньи за три тура — впервые с Месси 2017-го — и Жезус на трибуне.</p>
     </article>
 
   </div>
 
-  <h2 class="section-title">Разделы</h2>
+  <h2 class="section-title"><a href="/around/">Около спорта</a></h2>
 
-  <div class="grid">
+  <div class="grid grid--compact">
 
-    <div class="card">
-      <a href="/mma/" aria-label="Раздел ММА">
-        <img class="cover-img" src="/assets/img/khabib-nurmagomedov.jpg" alt="ММА" loading="lazy" width="400" height="250">
+    <article class="card">
+      <a href="/around/samye-dorogie-transfery-2026/" aria-label="Самые дорогие трансферы 2026 года: топ-10 и методология">
+        <img class="cover-img" src="/assets/img/samye-dorogie-transfery.jpg" alt="Морган Роджерс в форме сборной Англии" loading="lazy" width="400" height="250">
       </a>
-      <h3><a href="/mma/">ММА</a></h3>
-      <p>UFC и не только: разборы боёв, расклады по титульным гонкам, что стоит за результатами карда.</p>
-    </div>
+      <p class="meta"><time datetime="2026-11-22">22 ноября 2026</time></p>
+      <h3><a href="/around/samye-dorogie-transfery-2026/">Самые дорогие трансферы лета-2026: топ-10 и почему списки расходятся</a></h3>
+    </article>
 
-    <div class="card">
-      <a href="/football/" aria-label="Раздел Футбол">
-        <img class="cover-img" src="/assets/img/messi-poker-mls.jpg" alt="Футбол" loading="lazy" width="400" height="250">
+    <article class="card">
+      <a href="/around/nurmagomedovy-posle-draki-s-merabom/" aria-label="Нурмагомедовы после драки с Мерабом: задержание в Абу-Даби, молчание Хабиба и три сценария">
+        <img class="cover-img" src="/assets/img/khabib-2024.jpg" alt="Хабиб Нурмагомедов на пресс-конференции" loading="lazy" width="400" height="250">
       </a>
-      <h3><a href="/football/">Футбол</a></h3>
-      <p>РПЛ, топ-5 лиг, MLS и трансферы. Что реально произошло в туре и почему это важно дальше.</p>
-    </div>
+      <p class="meta"><time datetime="2026-11-12">12 ноября 2026</time></p>
+      <h3><a href="/around/nurmagomedovy-posle-draki-s-merabom/">Нурмагомедовы после драки с Мерабом: задержание, молчание Хабиба и три сценария</a></h3>
+    </article>
 
-    <div class="card">
-      <a href="/around/" aria-label="Раздел Около спорта">
-        <img class="cover-img" src="/assets/img/krasnodar-stadion-bilety.jpg" alt="Около спорта" loading="lazy" width="400" height="250">
+    <article class="card">
+      <a href="/around/pochemu-ronaldu-ushel-iz-sbornoy-portugalii/" aria-label="Почему Роналду ушёл из сборной Португалии: конфликт с Жезушем, 30 дней дисквалификации и вернётся ли он в ноябре">
+        <img class="cover-img" src="/assets/img/ronaldo-sbornaya-portugalii.jpg" alt="Криштиану Роналду в форме сборной Португалии" loading="lazy" width="400" height="250">
       </a>
-      <h3><a href="/around/">Около спорта</a></h3>
-      <p>Скандалы, конфликты, деньги и регламенты — полные разборы всего, что происходит вокруг игры и октагона.</p>
-    </div>
+      <p class="meta"><time datetime="2026-10-05">5 октября 2026</time></p>
+      <h3><a href="/around/pochemu-ronaldu-ushel-iz-sbornoy-portugalii/">Почему Роналду ушёл из сборной Португалии: конфликт с Жезушем, 30 дней дисквалификации и вернётся ли он в ноябре</a></h3>
+    </article>
 
   </div>
 
-  <h2 class="section-title">О чём этот сайт</h2>
-  <p>Dailysport — подборка новостей, фактов, обзоров и мнений о футболе и смешанных единоборствах. Мы не пересказываем пресс-релизы: каждый материал — это проверенные факты со ссылками на источники плюс авторская аналитика, объясняющая последствия. Подробнее о принципах — на странице <a href="/about/">о сайте</a>.</p>
+  <section class="about-strip">
+    <h2>О Dailysport</h2>
+    <div>
+      <p>Dailysport — независимое русскоязычное издание о футболе и ММА. Мы пишем о российских игроках и бойцах из СНГ, трансферах, турнирах UFC и RAF и деньгах вокруг спорта. В статьях есть собственные подсчёты, таблицы и ссылки на источники.</p>
+      <p>Прогнозов и советов по ставкам здесь нет. <a href="/about/">Как мы работаем с фактами</a></p>
+    </div>
+  </section>
 
 </main>
 
