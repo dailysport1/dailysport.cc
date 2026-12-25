@@ -6,7 +6,37 @@
     <description>Новости, разборы и факты о футболе и ММА с проверенными источниками.</description>
     <language>ru</language>
     <atom:link href="https://dailysport.cc/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 22:03:08 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:01:18 +0300</lastBuildDate>
+    <item>
+      <title>Что такое RAF: лига, которая платит звёздам UFC за борьбу</title>
+      <link>https://dailysport.cc/around/raf-liga/</link>
+      <guid isPermaLink="true">https://dailysport.cc/around/raf-liga/</guid>
+      <pubDate>Sat, 26 Dec 2026 10:00:00 +0300</pubDate>
+      <category>around</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>Real American Freestyle: кто создал лигу, сколько платят Чимаеву и Царукяну, почему бойцы UFC просят разрешения и как устроены правила. Объясняем с нуля.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/raf-liga.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Зимнее трансферное окно 2027: как оно устроено и что задумали клубы РПЛ</title>
+      <link>https://dailysport.cc/football/zimnee-transfernoe-okno/</link>
+      <guid isPermaLink="true">https://dailysport.cc/football/zimnee-transfernoe-okno/</guid>
+      <pubDate>Sat, 26 Dec 2026 10:00:00 +0300</pubDate>
+      <category>football</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>Зимнее окно в РПЛ работает с 22 января по 18 февраля 2027 года. Объясняем правила FIFA, даты в Европе и что задумали «Зенит», «Спартак» и «Динамо».</description>
+      <media:content url="https://dailysport.cc/assets/img/og/zimnee-transfernoe-okno.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Следующий соперник Чимаева в RAF: четыре кандидата в цифрах</title>
+      <link>https://dailysport.cc/mma/chimaev-sleduyushiy-boy/</link>
+      <guid isPermaLink="true">https://dailysport.cc/mma/chimaev-sleduyushiy-boy/</guid>
+      <pubDate>Sat, 26 Dec 2026 10:00:00 +0300</pubDate>
+      <category>mma</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>Сен-Пьер, Никал, Махачев или Царукян: сравниваем четырёх кандидатов на схватку с Чимаевым по борцовской базе, возрасту и статусу переговоров.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/chimaev-sleduyushiy-boy.jpg" medium="image"/>
+    </item>
     <item>
       <title>Почему «Кайрат» вылетел из Лиги конференций</title>
       <link>https://dailysport.cc/around/kairat-conference-vylet/</link>
@@ -18,13 +48,13 @@
       <media:content url="https://dailysport.cc/assets/img/og/kairat-conference-vylet.jpg" medium="image"/>
     </item>
     <item>
-      <title>Чимаев — Эванс: цифры перед RAF 16</title>
+      <title>Чимаев — Эванс: результат RAF 16 и что дальше</title>
       <link>https://dailysport.cc/mma/chimaev-evans-raf16/</link>
       <guid isPermaLink="true">https://dailysport.cc/mma/chimaev-evans-raf16/</guid>
       <pubDate>Sat, 19 Dec 2026 12:10:00 +0300</pubDate>
       <category>mma</category>
       <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Чимаев защищает титул RAF против 47-летнего Эванса. Считаем пять побед, разбираем борцовское прошлое соперника и смысл подписания Махачева.</description>
+      <description>Чимаев защитил титул RAF: 10:0 над Эвансом за 42 секунды. Шесть побед за 580 секунд, вызов Сен-Пьеру и расклад с Махачевым.</description>
       <media:content url="https://dailysport.cc/assets/img/og/chimaev-evans-raf16.jpg" medium="image"/>
     </item>
     <item>
@@ -276,36 +306,6 @@
       <dc:creator>Юрий Лютиков</dc:creator>
       <description>Ислам Махачев назвал следующий бой одним из последних: рекорд 29-1, все бои и титулы, реакция Уайта и бойцов, Пратес — Моралес, когда возвращение.</description>
       <media:content url="https://dailysport.cc/assets/img/islam-makhachev-2025.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Арсен Захарян: статистика, зарплата и почему он не играет в «Реал Сосьедаде»</title>
-      <link>https://dailysport.cc/football/arsen-zakharyan/</link>
-      <guid isPermaLink="true">https://dailysport.cc/football/arsen-zakharyan/</guid>
-      <pubDate>Thu, 29 Oct 2026 12:00:00 +0300</pubDate>
-      <category>football</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Арсен Захарян — «Реал Сосьедад»: 290 минут и 2 гола в сезоне, замена в перерыве против «Торренсе», зарплата, травмы и аренда.</description>
-      <media:content url="https://dailysport.cc/assets/img/og/arsen-zakharyan-2021.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>RAF 14: пояс Царукяна, титул Чимаева и все результаты</title>
-      <link>https://dailysport.cc/mma/raf-14/</link>
-      <guid isPermaLink="true">https://dailysport.cc/mma/raf-14/</guid>
-      <pubDate>Sun, 25 Oct 2026 16:00:00 +0300</pubDate>
-      <category>mma</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>RAF 14: Царукян взял пояс за 78 секунд, Чимаев оставил Лоулера без балла. В Абу-Даби оба победили 10:0, а Лазишвили сенсационно обыграл Фейбера.</description>
-      <media:content url="https://dailysport.cc/assets/img/og/robbie-lawler-raf-14.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>UFC 333: 58 тейкдаунов Мераба, три раунда Яна и вопрос, который Уайт решал всю ночь — О</title>
-      <link>https://dailysport.cc/mma/ufc-333/</link>
-      <guid isPermaLink="true">https://dailysport.cc/mma/ufc-333/</guid>
-      <pubDate>Sun, 25 Oct 2026 14:00:00 +0300</pubDate>
-      <category>mma</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>UFC 333: все результаты, статистика боя Ян — Двалишвили по раундам, первое поражение Евлоева и выбор Уайта между О</description>
-      <media:content url="https://dailysport.cc/assets/img/og/volkanovski-ufc-333-itogi.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
