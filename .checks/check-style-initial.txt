@@ -1,0 +1,161 @@
+!! site/about/index.html
+   - тире 2.4 на 1000 знаков (лимит 2.0)
+!! site/around/pochemu-ronaldu-ushel-iz-sbornoy-portugalii/index.html
+   - тире 4.1 на 1000 знаков (лимит 2.0)
+   - ключевой ×1: «ключевые»
+!! site/around/zenit-krasnodar-konflikt-iz-za-biletov/index.html
+   - тире 4.1 на 1000 знаков (лимит 2.0)
+   - ... деталь ×2: «Важная деталь»
+   - ключевой ×1: «Ключевое»
+   - один из лучших/главных без цифры — внимание ×1: «один из лучших»
+!! site/author/yuriy-lyutikov/index.html
+   - тире 2.8 на 1000 знаков (лимит 2.0)
+!! site/football/apl-5-tur-18-20-sentyabrya-vo-skolko-msk-almaty-gde-smotret/index.html
+   - тире 9.4 на 1000 знаков (лимит 2.0)
+!! site/football/arsen-zakharyan/index.html
+   - тире 4.6 на 1000 знаков (лимит 2.0)
+   - почти литературно/анекдотично/комично ×1: «почти литературн»
+   - ключевой ×1: «Ключевые»
+!! site/football/atletiko-real-2-1-derbi-udalenie-heysena-tablitsa-la-ligi/index.html
+   - тире 4.9 на 1000 знаков (лимит 2.0)
+!! site/football/barcelona-rayo-5-2-yamal-raphinha-dubli/index.html
+   - тире 4.7 на 1000 знаков (лимит 2.0)
+!! site/football/chelsea-camara-monaco-sorval-transfer-dedlayn/index.html
+   - тире 4.5 на 1000 знаков (лимит 2.0)
+!! site/football/crystal-palace-manchester-city-cherki-haaland/index.html
+   - тире 3.9 на 1000 знаков (лимит 2.0)
+!! site/football/enzo-fernandez-man-city-125-deadline-day/index.html
+   - тире 4.2 на 1000 знаков (лимит 2.0)
+   - И, наконец ×1: «И, наконец»
+!! site/football/fakel-zenit-0-1-penalti-soboleva/index.html
+   - тире 4.1 на 1000 знаков (лимит 2.0)
+!! site/football/gabriel-jesus-barcelona-transfer/index.html
+   - тире 3.8 на 1000 знаков (лимит 2.0)
+!! site/football/kogda-rossiyu-dopustyat-k-futbolu-fifa-uefa/index.html
+   - тире 5.3 на 1000 знаков (лимит 2.0)
+   - проговорено/проговорить ×1: «проговор»
+!! site/football/krasnodar-rostov-6-tur-rpl/index.html
+   - тире 3.6 на 1000 знаков (лимит 2.0)
+!! site/football/liga-chempionov-1-tur-raspisanie-vo-skolko-8-10-sentyabrya/index.html
+   - тире 12.8 на 1000 знаков (лимит 2.0)
+!! site/football/liga-evropy-1-tur-raspisanie-vo-skolko-16-17-sentyabrya/index.html
+   - тире 7.1 на 1000 знаков (лимит 2.0)
+!! site/football/martinez-chelsea-transfer-brighton/index.html
+   - тире 3.6 на 1000 знаков (лимит 2.0)
+!! site/football/messi-poker-inter-miami-montreal/index.html
+   - тире 3.5 на 1000 знаков (лимит 2.0)
+   - не просто X, а Y ×1: «не просто играет, а »
+!! site/football/messi-zavershil-kareru-v-sbornoy-argentiny/index.html
+   - тире 3.2 на 1000 знаков (лимит 2.0)
+!! site/football/mudrik-tottenham-arenda-chelsea/index.html
+   - тире 3.8 на 1000 знаков (лимит 2.0)
+!! site/football/pochemu-sbornaya-rossii-35-mesto-reyting-fifa/index.html
+   - тире 6.5 на 1000 знаков (лимит 2.0)
+!! site/football/rossiya-namibiya-3-oktyabrya-vo-skolko-gde-smotret-bilety/index.html
+   - тире 8.0 на 1000 знаков (лимит 2.0)
+!! site/football/rossiya-nigeriya-6-oktyabrya-vo-skolko-gde-smotret-sostav/index.html
+   - тире 8.4 на 1000 знаков (лимит 2.0)
+!! site/football/rpl-10-tur-raspisanie-vo-skolko-9-11-oktyabrya-krasnodar-zenit/index.html
+   - тире 8.0 на 1000 знаков (лимит 2.0)
+!! site/football/rpl-8-tur-raspisanie-vo-skolko-11-13-sentyabrya/index.html
+   - тире 8.1 на 1000 знаков (лимит 2.0)
+!! site/football/rpl-9-tur-raspisanie-vo-skolko-16-17-sentyabrya/index.html
+   - тире 7.4 на 1000 знаков (лимит 2.0)
+!! site/football/sbornaya-rossii-iran-kogo-vyzval-karpin-kogda-match/index.html
+   - тире 5.0 на 1000 знаков (лимит 2.0)
+!! site/football/skolko-stoit-sbornaya-rossii-cena-igrokov-karpina/index.html
+   - тире 6.9 на 1000 знаков (лимит 2.0)
+!! site/football/spartak-orenburg-rpl-daku-penalti/index.html
+   - тире 4.2 на 1000 знаков (лимит 2.0)
+!! site/football/zenit-otkazal-rome-luis-enrique-43-mln/index.html
+   - тире 4.6 на 1000 знаков (лимит 2.0)
+!! site/football/zenit/index.html
+   - тире 5.7 на 1000 знаков (лимит 2.0)
+   - ключевой ×1: «Ключевые»
+!! site/mma/boytsy-ufc-v-borbe-raf-vse-shvatki-schet/index.html
+   - тире 5.6 на 1000 знаков (лимит 2.0)
+   - ... деталь ×1: «Важная деталь»
+   - один из лучших/главных без цифры — внимание ×1: «один из сильнейших»
+!! site/mma/chimaev-berns-raf-13-kogda-vo-skolko-gde-smotret/index.html
+   - тире 7.0 на 1000 знаков (лимит 2.0)
+!! site/mma/chimaev-borralho-caio-otvet-ufc-334/index.html
+   - тире 4.7 на 1000 знаков (лимит 2.0)
+!! site/mma/chimaev-vudli-rezultat-raf-moscow-kto-sleduyushiy/index.html
+   - тире 5.3 на 1000 знаков (лимит 2.0)
+!! site/mma/chimaev-vyzov-borralho-strickland/index.html
+   - тире 6.4 на 1000 знаков (лимит 2.0)
+!! site/mma/dana-white-usman-nurmagomedov-perestupil-chertu/index.html
+   - тире 4.0 на 1000 знаков (лимит 2.0)
+   - Напомним ×1: «Напомним»
+   - зафиксировали оба ×1: «зафиксировали оба»
+!! site/mma/islam-makhachev/index.html
+   - тире 6.0 на 1000 знаков (лимит 2.0)
+   - И, наконец ×1: «И, наконец»
+   - Напомним ×1: «Напомним»
+   - ... деталь ×1: «Вторая деталь»
+   - Реальная проблема ×1: «Реальная проблема»
+   - проговорено/проговорить ×1: «проговор»
+!! site/mma/khamzat-chimaev-vse-boi-statistika/index.html
+   - тире 8.3 на 1000 знаков (лимит 2.0)
+!! site/mma/khamzat-chimaev/index.html
+   - тире 5.6 на 1000 знаков (лимит 2.0)
+   - ключевой ×1: «Ключевые»
+!! site/mma/makhachev-record-ufc-330/index.html
+   - тире 4.2 на 1000 знаков (лимит 2.0)
+!! site/mma/michael-page-ukhodit-iz-ufc-pochemu-ne-prodlili-kontrakt/index.html
+   - тире 3.6 на 1000 знаков (лимит 2.0)
+!! site/mma/movsar-evloev-vse-boi-ufc-statistika/index.html
+   - тире 6.5 на 1000 знаков (лимит 2.0)
+!! site/mma/noche-ufc-12-sentyabrya-vo-skolko-kard-silva-delgado/index.html
+   - тире 7.4 на 1000 знаков (лимит 2.0)
+!! site/mma/nsac-fines-cage-jumping-ufc-329/index.html
+   - тире 2.5 на 1000 знаков (лимит 2.0)
+!! site/mma/pereira-gane-revansh-kogda-vozmozhen-i-chto-meshaet/index.html
+   - тире 3.7 на 1000 знаков (лимит 2.0)
+!! site/mma/raf-14/index.html
+   - тире 6.7 на 1000 знаков (лимит 2.0)
+!! site/mma/shevchenko-silva-ufc-332/index.html
+   - тире 3.7 на 1000 знаков (лимит 2.0)
+   - это не X — это Y ×1: «Это не претендентка «по очереди» — это»
+!! site/mma/song-yadong-nokaut-umar-nurmagomedov/index.html
+   - тире 3.3 на 1000 знаков (лимит 2.0)
+   - ... деталь ×1: «Забавная деталь»
+   - почти литературно/анекдотично/комично ×2: «почти комичн»
+   - по гамбургскому счёту ×1: «гамбургск»
+!! site/mma/song-yadong-reyting-ufc-tretiy-cejudo/index.html
+   - тире 6.3 на 1000 знаков (лимит 2.0)
+!! site/mma/ufc-331-rezultaty-vseh-boev-bonusy-carukyan-nokaut-ruffi/index.html
+   - тире 6.4 на 1000 знаков (лимит 2.0)
+!! site/mma/ufc-331-van-pantozha-2-vo-skolko-kard-carukyan-ruffi/index.html
+   - тире 8.2 на 1000 знаков (лимит 2.0)
+!! site/mma/ufc-332-bez-glavnogo-boya/index.html
+   - тире 5.7 на 1000 знаков (лимит 2.0)
+!! site/mma/ufc-332-vo-skolko-msk-kard-silva-van-cun-kopylov/index.html
+   - тире 5.9 на 1000 знаков (лимит 2.0)
+!! site/mma/ufc-333-vo-skolko-msk-kard-gde-smotret-evloev-yan/index.html
+   - тире 7.2 на 1000 знаков (лимит 2.0)
+   - ключевой ×1: «ключевые»
+!! site/mma/ufc-333-yan-dvalishvili-trilogy/index.html
+   - тире 6.3 на 1000 знаков (лимит 2.0)
+!! site/mma/ufc-333/index.html
+   - тире 6.6 на 1000 знаков (лимит 2.0)
+!! site/mma/ufc-fight-night-26-sentyabrya-rosas-barcelos-vo-skolko-msk-kard/index.html
+   - тире 6.5 на 1000 знаков (лимит 2.0)
+   - проговорено/проговорить ×1: «проговор»
+!! site/mma/ufc-paris-andrusca-wood-zamena/index.html
+   - тире 4.7 на 1000 знаков (лимит 2.0)
+!! site/mma/ufc-shanghai-286-full-results-bonuses/index.html
+   - тире 4.4 на 1000 знаков (лимит 2.0)
+!! site/mma/usman-nurmagomedov-song-yadong-incident/index.html
+   - тире 3.4 на 1000 знаков (лимит 2.0)
+!! site/mma/valentina-shevchenko/index.html
+   - тире 4.5 на 1000 знаков (лимит 2.0)
+   - ключевой ×1: «Ключевые»
+!! site/mma/yan-shorty-flag-rossii-ufc-333/index.html
+   - тире 5.7 на 1000 знаков (лимит 2.0)
+!! site/mma/zhan-silva-posle-delgado-titulnyy-boy-ili-sterling/index.html
+   - тире 4.2 на 1000 знаков (лимит 2.0)
+!! site/privacy/index.html
+   - тире 2.1 на 1000 знаков (лимит 2.0)
+
+Файлов с нарушениями: 66 из 101
