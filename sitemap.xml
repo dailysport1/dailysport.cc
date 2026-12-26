@@ -7,7 +7,7 @@
   </url>
   <url>
     <loc>https://dailysport.cc/around/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -32,12 +32,17 @@
   </url>
   <url>
     <loc>https://dailysport.cc/around/raf-liga/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dailysport.cc/around/samye-dorogie-transfery-2026/</loc>
     <lastmod>2026-11-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dailysport.cc/around/ufc-kazakhstan-2027/</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -47,7 +52,7 @@
   </url>
   <url>
     <loc>https://dailysport.cc/author/yuriy-lyutikov/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -122,8 +127,13 @@
   </url>
   <url>
     <loc>https://dailysport.cc/football/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dailysport.cc/football/khusanov-pravyy-zashchitnik/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dailysport.cc/football/kogda-rossiyu-dopustyat-k-futbolu-fifa-uefa/</loc>
@@ -252,7 +262,7 @@
   </url>
   <url>
     <loc>https://dailysport.cc/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -312,7 +322,7 @@
   </url>
   <url>
     <loc>https://dailysport.cc/mma/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -477,7 +487,12 @@
   </url>
   <url>
     <loc>https://dailysport.cc/mma/umar-nurmagomedov/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dailysport.cc/mma/umar-nurmagomedov-basharat/</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -507,17 +522,17 @@
   </url>
   <url>
     <loc>https://dailysport.cc/schedule/football/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dailysport.cc/schedule/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dailysport.cc/schedule/mma/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
