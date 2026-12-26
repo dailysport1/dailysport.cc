@@ -6,7 +6,37 @@
     <description>Новости, разборы и факты о футболе и ММА с проверенными источниками.</description>
     <language>ru</language>
     <atom:link href="https://dailysport.cc/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 23:01:18 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:03:13 +0300</lastBuildDate>
+    <item>
+      <title>UFC в Казахстане: что купили на самом деле</title>
+      <link>https://dailysport.cc/around/ufc-kazakhstan-2027/</link>
+      <guid isPermaLink="true">https://dailysport.cc/around/ufc-kazakhstan-2027/</guid>
+      <pubDate>Sun, 27 Dec 2026 10:00:00 +0300</pubDate>
+      <category>around</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>UFC официально придет в Алматы в 2027 году, но дата, арена и кард не объявлены. Разделяем контракт, слова тренера Рахмонова и неподтвержденные цифры.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/ufc-kazakhstan-2027.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Бой Умара с Башаратом: почему UFC отпустил бойца 16-0</title>
+      <link>https://dailysport.cc/mma/umar-nurmagomedov-basharat/</link>
+      <guid isPermaLink="true">https://dailysport.cc/mma/umar-nurmagomedov-basharat/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0300</pubDate>
+      <category>mma</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>Фарид Башарат выиграл 16 боев из 16, но не получил новый контракт UFC. Разбираем слова Даны Уайта, статистику и почему RAF выгоден обеим сторонам.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/umar-nurmagomedov-basharat.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Почему Хусанов играет справа, а не в центре обороны</title>
+      <link>https://dailysport.cc/football/khusanov-pravyy-zashchitnik/</link>
+      <guid isPermaLink="true">https://dailysport.cc/football/khusanov-pravyy-zashchitnik/</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0300</pubDate>
+      <category>football</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>Мареска три матча подряд ставит Хусанова справа. Разбираем по матчам и цитатам, почему центрбек оказался на фланге и чем это рискует обернуться.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/khusanov-pravyy-zashchitnik.jpg" medium="image"/>
+    </item>
     <item>
       <title>Что такое RAF: лига, которая платит звёздам UFC за борьбу</title>
       <link>https://dailysport.cc/around/raf-liga/</link>
@@ -276,36 +306,6 @@
       <dc:creator>Юрий Лютиков</dc:creator>
       <description>Трамп предложил Дане Уайту пост пресс-секретаря и попросил взять помощниками Хабиба, Махачева, Гэйджи, Кормье, Нуньес и Харрисон. Текст поста и хронология.</description>
       <media:content url="https://dailysport.cc/assets/img/og/trump-white-house-ufc.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Александр Головин: статистика, зарплата в «Монако» и почему он не ушёл в «Зенит»</title>
-      <link>https://dailysport.cc/football/aleksandr-golovin/</link>
-      <guid isPermaLink="true">https://dailysport.cc/football/aleksandr-golovin/</guid>
-      <pubDate>Tue, 03 Nov 2026 13:00:00 +0300</pubDate>
-      <category>football</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Головин в «Монако»: статистика по сезонам, зарплата €3,6–3,9 млн, контракт до 2029, травмы, 11 голов за сборную и почему летом сорвался переход в «Зенит».</description>
-      <media:content url="https://dailysport.cc/assets/img/og/aleksandr-golovin.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Умар Нурмагомедов: рекорд 20-2 и когда возвращение в UFC</title>
-      <link>https://dailysport.cc/mma/umar-nurmagomedov/</link>
-      <guid isPermaLink="true">https://dailysport.cc/mma/umar-nurmagomedov/</guid>
-      <pubDate>Tue, 03 Nov 2026 12:00:00 +0300</pubDate>
-      <category>mma</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Почему Умар Нурмагомедов не вышел против Фейбера на RAF, чем закончилась драка в отеле Абу-Даби, рекорд 20-2 и сроки возвращения в UFC.</description>
-      <media:content url="https://dailysport.cc/assets/img/og/umar-nurmagomedov.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Ислам Махачев: рекорд 29-1 и почему следующий бой — один из последних</title>
-      <link>https://dailysport.cc/mma/islam-makhachev/</link>
-      <guid isPermaLink="true">https://dailysport.cc/mma/islam-makhachev/</guid>
-      <pubDate>Sun, 01 Nov 2026 12:00:00 +0300</pubDate>
-      <category>mma</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Ислам Махачев назвал следующий бой одним из последних: рекорд 29-1, все бои и титулы, реакция Уайта и бойцов, Пратес — Моралес, когда возвращение.</description>
-      <media:content url="https://dailysport.cc/assets/img/islam-makhachev-2025.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
