@@ -1,0 +1,8 @@
+#!/bin/bash
+# Скопируй в config.sh и вставь токен. config.sh НЕ коммитится (см. .gitignore).
+
+GITHUB_TOKEN=""                      # fine-grained PAT, только на репозиторий dailysport.cc
+GITHUB_OWNER="dailysport1"
+GITHUB_REPO="dailysport.cc"
+GITHUB_BRANCH="main"
+SITE_URL="https://dailysport.cc"
