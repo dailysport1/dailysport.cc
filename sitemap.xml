@@ -7,7 +7,7 @@
   </url>
   <url>
     <loc>https://dailysport.cc/around/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -46,13 +46,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://dailysport.cc/around/ufc-paramount-ppv/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://dailysport.cc/around/zenit-krasnodar-konflikt-iz-za-biletov/</loc>
     <lastmod>2026-10-22</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dailysport.cc/author/yuriy-lyutikov/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -127,7 +132,7 @@
   </url>
   <url>
     <loc>https://dailysport.cc/football/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -216,6 +221,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://dailysport.cc/football/safonov-risser-lens-psg/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://dailysport.cc/football/sbornaya-rossii/</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
@@ -242,7 +252,7 @@
   </url>
   <url>
     <loc>https://dailysport.cc/football/zakharyan-pochemu-ne-igraet/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -262,7 +272,7 @@
   </url>
   <url>
     <loc>https://dailysport.cc/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -322,7 +332,7 @@
   </url>
   <url>
     <loc>https://dailysport.cc/mma/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -407,7 +417,12 @@
   </url>
   <url>
     <loc>https://dailysport.cc/mma/roman-kopylov/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dailysport.cc/mma/sadulaev-buchanan-raf17/</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -522,17 +537,17 @@
   </url>
   <url>
     <loc>https://dailysport.cc/schedule/football/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dailysport.cc/schedule/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dailysport.cc/schedule/mma/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
