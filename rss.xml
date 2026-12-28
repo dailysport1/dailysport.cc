@@ -6,7 +6,37 @@
     <description>Новости, разборы и факты о футболе и ММА с проверенными источниками.</description>
     <language>ru</language>
     <atom:link href="https://dailysport.cc/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 27 Dec 2026 00:03:13 +0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:15:21 +0300</lastBuildDate>
+    <item>
+      <title>UFC без PPV: год, который принес $519 млн за квартал</title>
+      <link>https://dailysport.cc/around/ufc-paramount-ppv/</link>
+      <guid isPermaLink="true">https://dailysport.cc/around/ufc-paramount-ppv/</guid>
+      <pubDate>Mon, 28 Dec 2026 20:40:00 +0300</pubDate>
+      <category>around</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>Сделка UFC и Paramount на $7,7 млрд завершила первый год без платных трансляций. Считаем экономику для зрителя, TKO и стриминга.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/ufc-paramount-ppv.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Садулаев — Бьюкенен: когда схватка и кто такой соперник</title>
+      <link>https://dailysport.cc/mma/sadulaev-buchanan-raf17/</link>
+      <guid isPermaLink="true">https://dailysport.cc/mma/sadulaev-buchanan-raf17/</guid>
+      <pubDate>Mon, 28 Dec 2026 20:20:00 +0300</pubDate>
+      <category>mma</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>Абдулрашид Садулаев встретится со Стивеном Бьюкененом на RAF 17 в Шарлотте. Время по Москве, статистика, путь американца и значение схватки.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/sadulaev-buchanan-raf17.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Сафонов против Риссера: вратарский тест ПСЖ в Лансе</title>
+      <link>https://dailysport.cc/football/safonov-risser-lens-psg/</link>
+      <guid isPermaLink="true">https://dailysport.cc/football/safonov-risser-lens-psg/</guid>
+      <pubDate>Mon, 28 Dec 2026 20:00:00 +0300</pubDate>
+      <category>football</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>3 января «Ланс» принимает ПСЖ. Сравниваем сезон Матвея Сафонова и Робина Риссера по сейвам, сухим матчам и предотвращенным голам.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/safonov-risser-lens-psg.jpg" medium="image"/>
+    </item>
     <item>
       <title>UFC в Казахстане: что купили на самом деле</title>
       <link>https://dailysport.cc/around/ufc-kazakhstan-2027/</link>
@@ -276,36 +306,6 @@
       <dc:creator>Юрий Лютиков</dc:creator>
       <description>Усман Нурмагомедов с группой напал на Мераба Двалишвили в отеле перед RAF Abu Dhabi. Что будет с контрактом Усмана в UFC и боем Умара с Фейбером.</description>
       <media:content url="https://dailysport.cc/assets/img/usman-nurmagomedov-attack-lead.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>«Спартак»: таблица, состав и дерби с «Динамо» 6 декабря</title>
-      <link>https://dailysport.cc/football/spartak/</link>
-      <guid isPermaLink="true">https://dailysport.cc/football/spartak/</guid>
-      <pubDate>Tue, 10 Nov 2026 13:00:00 +0300</pubDate>
-      <category>football</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>«Спартак» третий в РПЛ с 31 очком после 16 туров. Итоги ноября, состав, статистика против топов и дерби с «Динамо» 6 декабря.</description>
-      <media:content url="https://dailysport.cc/assets/img/spartak-lukoil-arena.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Пётр Ян: рекорд 21-5, все бои в UFC и кто следующий после трилогии с Мерабом</title>
-      <link>https://dailysport.cc/mma/petr-yan/</link>
-      <guid isPermaLink="true">https://dailysport.cc/mma/petr-yan/</guid>
-      <pubDate>Tue, 10 Nov 2026 12:00:00 +0300</pubDate>
-      <category>mma</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Рекорд Петра Яна 21-5: все 17 боёв в UFC, кому проиграл, рост и вес, статистика, гонорары и кто следующий соперник чемпиона после UFC 333.</description>
-      <media:content url="https://dailysport.cc/assets/img/og/petr-yan-2026.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Трамп зовёт Уайта в пресс-секретари: в команде Хабиб и Махачев</title>
-      <link>https://dailysport.cc/mma/tramp-uait-press-sekretar/</link>
-      <guid isPermaLink="true">https://dailysport.cc/mma/tramp-uait-press-sekretar/</guid>
-      <pubDate>Sat, 07 Nov 2026 21:00:00 +0300</pubDate>
-      <category>mma</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Трамп предложил Дане Уайту пост пресс-секретаря и попросил взять помощниками Хабиба, Махачева, Гэйджи, Кормье, Нуньес и Харрисон. Текст поста и хронология.</description>
-      <media:content url="https://dailysport.cc/assets/img/og/trump-white-house-ufc.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
