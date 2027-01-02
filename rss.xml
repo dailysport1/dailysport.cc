@@ -6,7 +6,37 @@
     <description>Новости, разборы и факты о футболе и ММА с проверенными источниками.</description>
     <language>ru</language>
     <atom:link href="https://dailysport.cc/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 21:14:18 +0300</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:59:34 +0300</lastBuildDate>
+    <item>
+      <title>UFC на TNT и TBS: зачем лиге кабельное после Paramount</title>
+      <link>https://dailysport.cc/around/ufc-tnt-tbs/</link>
+      <guid isPermaLink="true">https://dailysport.cc/around/ufc-tnt-tbs/</guid>
+      <pubDate>Sat, 02 Jan 2027 13:40:00 +0300</pubDate>
+      <category>around</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>Дана Уайт подтвердил план вывести UFC на TNT и TBS в 2027 году. Разбираем, зачем кабельное после сделки Paramount за $7,7 млрд.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/ufc-tnt-tbs.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Почему Махачев борется на RAF 17, а не защищает пояс UFC</title>
+      <link>https://dailysport.cc/mma/makhachev-jackson-raf17/</link>
+      <guid isPermaLink="true">https://dailysport.cc/mma/makhachev-jackson-raf17/</guid>
+      <pubDate>Sat, 02 Jan 2027 13:20:00 +0300</pubDate>
+      <category>mma</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>Махачев встречается с Джексоном на RAF 17 за неделю до временного титула на UFC 336. Сверяем объяснения Уайта, чемпиона и Стерлинга.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/makhachev-jackson-raf17.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Шевалье может уйти из ПСЖ: кто займёт место за Сафоновым</title>
+      <link>https://dailysport.cc/football/chevalier-ukhodit-pszh/</link>
+      <guid isPermaLink="true">https://dailysport.cc/football/chevalier-ukhodit-pszh/</guid>
+      <pubDate>Sat, 02 Jan 2027 13:00:00 +0300</pubDate>
+      <category>football</category>
+      <dc:creator>Юрий Лютиков</dc:creator>
+      <description>ПСЖ отпустит Шевалье только после замены. Разбираем варианты Вербрюггена, Риссера и Марина: статистика, цена риска и вероятный сценарий.</description>
+      <media:content url="https://dailysport.cc/assets/img/og/chevalier-ukhodit-pszh.jpg" medium="image"/>
+    </item>
     <item>
       <title>Сколько зарабатывает Месси в «Интер Майами» в 2026 году</title>
       <link>https://dailysport.cc/around/messi-zarplata-inter-miami/</link>
@@ -48,13 +78,13 @@
       <media:content url="https://dailysport.cc/assets/img/og/ufc-paramount-ppv.jpg" medium="image"/>
     </item>
     <item>
-      <title>Садулаев — Бьюкенен: когда схватка и кто такой соперник</title>
+      <title>Садулаев — Бьюкенен: статус схватки и кто такой соперник</title>
       <link>https://dailysport.cc/mma/sadulaev-buchanan-raf17/</link>
       <guid isPermaLink="true">https://dailysport.cc/mma/sadulaev-buchanan-raf17/</guid>
       <pubDate>Mon, 28 Dec 2026 20:20:00 +0300</pubDate>
       <category>mma</category>
       <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Абдулрашид Садулаев встретится со Стивеном Бьюкененом на RAF 17 в Шарлотте. Время по Москве, статистика, путь американца и значение схватки.</description>
+      <description>Схватка Садулаева с Бьюкененом анонсирована на RAF 17, но не выводится на актуальной странице события. Что известно о статусе и сопернике.</description>
       <media:content url="https://dailysport.cc/assets/img/og/sadulaev-buchanan-raf17.jpg" medium="image"/>
     </item>
     <item>
@@ -234,7 +264,7 @@
       <pubDate>Sun, 13 Dec 2026 12:00:00 +0300</pubDate>
       <category>mma</category>
       <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Царукян сказал, что UFC пообещала ему титульный бой. Разбираем три сценария с Гэтжи, Пимблеттом и Волкановски, операцию на спине и дату в Анахайме.</description>
+      <description>Царукян говорит, что соперник и дата уже есть: ориентир — март, Анахайм. Почему он снялся с RAF 17 и кто может быть за пояс.</description>
       <media:content url="https://dailysport.cc/assets/img/og/tsarukyan-titulnyy-boy.jpg" medium="image"/>
     </item>
     <item>
@@ -276,36 +306,6 @@
       <dc:creator>Юрий Лютиков</dc:creator>
       <description>Батраков в «Галатасарае»: 7 голов и 6 передач в 19 матчах, 4 мяча в ЛЧ, зарплата €3,25 млн, отступные €55 млн и статистика.</description>
       <media:content url="https://dailysport.cc/assets/img/og/aleksey-batrakov.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Самые дорогие трансферы 2026 года: топ-10 и методология</title>
-      <link>https://dailysport.cc/around/samye-dorogie-transfery-2026/</link>
-      <guid isPermaLink="true">https://dailysport.cc/around/samye-dorogie-transfery-2026/</guid>
-      <pubDate>Sun, 22 Nov 2026 20:00:00 +0300</pubDate>
-      <category>around</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Энзо Фернандес за €145 млн, рекорд для британца Роджерс и €1,14 млрд в топ-10: сводный рейтинг лета-2026 и почему списки расходятся.</description>
-      <media:content url="https://dailysport.cc/assets/img/samye-dorogie-transfery.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Матвей Сафонов: статистика, зарплата в ПСЖ и алименты</title>
-      <link>https://dailysport.cc/football/matvei-safonov/</link>
-      <guid isPermaLink="true">https://dailysport.cc/football/matvei-safonov/</guid>
-      <pubDate>Sun, 22 Nov 2026 19:00:00 +0300</pubDate>
-      <category>football</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Первый номер ПСЖ: цифры сезона 2026/27, четыре пенальти со сломанной рукой, оценки зарплаты и что решил Конституционный суд по алиментам.</description>
-      <media:content url="https://dailysport.cc/assets/img/matvei-safonov.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Мераб Двалишвили: рекорд 21-6, все бои в UFC и что дальше после Абу-Даби</title>
-      <link>https://dailysport.cc/mma/merab-dvalishvili/</link>
-      <guid isPermaLink="true">https://dailysport.cc/mma/merab-dvalishvili/</guid>
-      <pubDate>Sun, 15 Nov 2026 15:00:00 +0300</pubDate>
-      <category>mma</category>
-      <dc:creator>Юрий Лютиков</dc:creator>
-      <description>Рекорд Мераба Двалишвили 21-6: все 18 боёв в UFC, кому проиграл, рост и возраст, гонорары, схватки в RAF и победа над Мораесом после драки с Усманом.</description>
-      <media:content url="https://dailysport.cc/assets/img/og/merab-dvalishvili-ufc.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
